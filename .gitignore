@@ -1,0 +1,47 @@
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+Neo4j-*.txt
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary application outputs
+pipeline_results.json
+safe_query_results.json
+query_results.json
+generated_cypher.json
+optimized_context.json
+optimized_context.txt
+final_answer.json
+final_answer.txt
+citation_validation_report.json
+
+# Sample development outputs
+sample_*.json
+sample_*.txt
+schemes_data.txt
+rejected_entities.json
+
+# Logs and backups
+*.log
+archive/
