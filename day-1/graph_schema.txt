@@ -1,0 +1,97 @@
+DATASET:
+tn_government_schemes
+
+NODE LABELS:
+ApplicationAuthority (15 nodes)
+Beneficiary (2 nodes)
+Benefit (14 nodes)
+Crop (18 nodes)
+Department (1 nodes)
+District (21 nodes)
+Eligibility (62 nodes)
+Funding (55 nodes)
+PriorityGroup (11 nodes)
+Scheme (53 nodes)
+Sponsor (1 nodes)
+
+NODE PROPERTIES:
+ApplicationAuthority: dataset, id, name, normalized_name
+Beneficiary: dataset, id, name, normalized_name
+Benefit: dataset, id, name, normalized_name
+Crop: dataset, id, name, normalized_name
+Department: dataset, id, name, normalized_name
+District: dataset, id, name, normalized_name
+Eligibility: dataset, id, name, normalized_name, scheme_id
+Funding: dataset, id, name, normalized_name, scheme_id
+PriorityGroup: dataset, id, name, normalized_name
+Scheme: content, dataset, id, name, scheme_id, source
+Sponsor: dataset, id, name, normalized_name
+
+RELATIONSHIP PATTERNS:
+(:Scheme)-[:ADMINISTERED_BY]->(:Department)
+(:Scheme)-[:APPLY_TO]->(:ApplicationAuthority)
+(:Scheme)-[:AVAILABLE_IN]->(:District)
+(:Scheme)-[:BENEFITS]->(:Beneficiary)
+(:Scheme)-[:HAS_ELIGIBILITY]->(:Eligibility)
+(:Scheme)-[:HAS_FUNDING]->(:Funding)
+(:Scheme)-[:PRIORITIZES]->(:PriorityGroup)
+(:Scheme)-[:PROVIDES_BENEFIT]->(:Benefit)
+(:Scheme)-[:SPONSORED_BY]->(:Sponsor)
+(:Scheme)-[:TARGETS_CROP]->(:Crop)
+
+RELATIONSHIP PROPERTIES:
+ADMINISTERED_BY: dataset, evidence, evidence_verified, extraction_method, semantic_verified, source, source_field_matched, validation_status
+APPLY_TO: dataset, evidence, evidence_verified, extraction_method, source, validation_status
+AVAILABLE_IN: dataset, evidence, evidence_verified, extraction_method, source, validation_status
+BENEFITS: dataset, evidence, evidence_verified, extraction_method, source, validation_status
+HAS_ELIGIBILITY: dataset, evidence, evidence_verified, extraction_method, source, validation_status
+HAS_FUNDING: dataset, evidence, evidence_verified, extraction_method, source, validation_status
+PRIORITIZES: dataset, evidence, evidence_verified, extraction_method, source, validation_status
+PROVIDES_BENEFIT: dataset, evidence, evidence_verified, extraction_method, source, validation_status
+SPONSORED_BY: dataset, evidence, evidence_verified, extraction_method, source, validation_status
+TARGETS_CROP: dataset, evidence, evidence_verified, extraction_method, source, validation_status
+
+AVAILABLE DISTRICTS:
+251 backward blocks
+All TANSIDCO Industrial Estates
+Chennai
+Coimbatore
+Dharmapuri
+Dindigul
+Erode
+Krishnagiri
+Madurai
+Namakkal
+Perambalur
+Pudukkottai
+Salem
+Sivagangai
+Theni
+Thoothukudi
+Tirunelveli
+Trichy
+Vellore
+Villupuram
+Virudhunagar
+
+AVAILABLE BENEFITS:
+Compact Block Demonstration of 5 Ha. each
+Distribution of Certified seeds
+Distribution of Gypsum
+Distribution of Plant Protection Equipment
+Distribution of Rhizobium Packets
+Grants
+Incentives
+Organizing Integrated Pest Management Demonstration of 10 ha each
+Production of Foundation and Certified Seeds
+Rs.20,000/- per meeting
+Rs.400/- per group
+Rs.4000/- per group
+Rs.5000 per group
+Subsidy
+
+QUERY RULES:
+Filter scheme nodes using s.dataset = 'tn_government_schemes'.
+Use normalized_name for case-insensitive entity matching.
+Use read-only Cypher queries.
+Return source URLs and evidence when retrieving scheme details.

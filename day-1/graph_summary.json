@@ -1,0 +1,33 @@
+{
+    "total_schemes": 53,
+    "total_unique_nodes": 253,
+    "total_relationships": 600,
+    "reused_node_references": 400,
+    "duplicate_relationships": 0,
+    "node_distribution": {
+        "Scheme": 53,
+        "Department": 1,
+        "Sponsor": 1,
+        "Funding": 55,
+        "Beneficiary": 2,
+        "Benefit": 14,
+        "Eligibility": 62,
+        "District": 21,
+        "ApplicationAuthority": 15,
+        "PriorityGroup": 11,
+        "Crop": 18
+    },
+    "relationship_distribution": {
+        "ADMINISTERED_BY": 53,
+        "SPONSORED_BY": 53,
+        "HAS_FUNDING": 55,
+        "BENEFITS": 53,
+        "PROVIDES_BENEFIT": 64,
+        "HAS_ELIGIBILITY": 62,
+        "AVAILABLE_IN": 76,
+        "APPLY_TO": 122,
+        "PRIORITIZES": 38,
+        "TARGETS_CROP": 24
+    },
+    "graph_integrity": "passed"
+}

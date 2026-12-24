@@ -1,0 +1,460 @@
+{
+    "dataset": "tn_government_schemes",
+    "node_labels": [
+        {
+            "label": "ApplicationAuthority",
+            "total": 15
+        },
+        {
+            "label": "Beneficiary",
+            "total": 2
+        },
+        {
+            "label": "Benefit",
+            "total": 14
+        },
+        {
+            "label": "Crop",
+            "total": 18
+        },
+        {
+            "label": "Department",
+            "total": 1
+        },
+        {
+            "label": "District",
+            "total": 21
+        },
+        {
+            "label": "Eligibility",
+            "total": 62
+        },
+        {
+            "label": "Funding",
+            "total": 55
+        },
+        {
+            "label": "PriorityGroup",
+            "total": 11
+        },
+        {
+            "label": "Scheme",
+            "total": 53
+        },
+        {
+            "label": "Sponsor",
+            "total": 1
+        }
+    ],
+    "node_properties": [
+        {
+            "label": "ApplicationAuthority",
+            "properties": [
+                "id",
+                "name",
+                "dataset",
+                "normalized_name"
+            ]
+        },
+        {
+            "label": "Beneficiary",
+            "properties": [
+                "id",
+                "name",
+                "dataset",
+                "normalized_name"
+            ]
+        },
+        {
+            "label": "Benefit",
+            "properties": [
+                "id",
+                "name",
+                "dataset",
+                "normalized_name"
+            ]
+        },
+        {
+            "label": "Crop",
+            "properties": [
+                "id",
+                "name",
+                "dataset",
+                "normalized_name"
+            ]
+        },
+        {
+            "label": "Department",
+            "properties": [
+                "id",
+                "name",
+                "dataset",
+                "normalized_name"
+            ]
+        },
+        {
+            "label": "District",
+            "properties": [
+                "id",
+                "name",
+                "dataset",
+                "normalized_name"
+            ]
+        },
+        {
+            "label": "Eligibility",
+            "properties": [
+                "id",
+                "name",
+                "scheme_id",
+                "dataset",
+                "normalized_name"
+            ]
+        },
+        {
+            "label": "Funding",
+            "properties": [
+                "id",
+                "name",
+                "scheme_id",
+                "dataset",
+                "normalized_name"
+            ]
+        },
+        {
+            "label": "PriorityGroup",
+            "properties": [
+                "id",
+                "name",
+                "dataset",
+                "normalized_name"
+            ]
+        },
+        {
+            "label": "Scheme",
+            "properties": [
+                "id",
+                "name",
+                "source",
+                "scheme_id",
+                "content",
+                "dataset"
+            ]
+        },
+        {
+            "label": "Sponsor",
+            "properties": [
+                "id",
+                "name",
+                "dataset",
+                "normalized_name"
+            ]
+        }
+    ],
+    "relationship_patterns": [
+        {
+            "source_label": "Scheme",
+            "relationship": "ADMINISTERED_BY",
+            "target_label": "Department",
+            "total": 53
+        },
+        {
+            "source_label": "Scheme",
+            "relationship": "APPLY_TO",
+            "target_label": "ApplicationAuthority",
+            "total": 122
+        },
+        {
+            "source_label": "Scheme",
+            "relationship": "AVAILABLE_IN",
+            "target_label": "District",
+            "total": 76
+        },
+        {
+            "source_label": "Scheme",
+            "relationship": "BENEFITS",
+            "target_label": "Beneficiary",
+            "total": 53
+        },
+        {
+            "source_label": "Scheme",
+            "relationship": "HAS_ELIGIBILITY",
+            "target_label": "Eligibility",
+            "total": 62
+        },
+        {
+            "source_label": "Scheme",
+            "relationship": "HAS_FUNDING",
+            "target_label": "Funding",
+            "total": 55
+        },
+        {
+            "source_label": "Scheme",
+            "relationship": "PRIORITIZES",
+            "target_label": "PriorityGroup",
+            "total": 38
+        },
+        {
+            "source_label": "Scheme",
+            "relationship": "PROVIDES_BENEFIT",
+            "target_label": "Benefit",
+            "total": 64
+        },
+        {
+            "source_label": "Scheme",
+            "relationship": "SPONSORED_BY",
+            "target_label": "Sponsor",
+            "total": 53
+        },
+        {
+            "source_label": "Scheme",
+            "relationship": "TARGETS_CROP",
+            "target_label": "Crop",
+            "total": 24
+        }
+    ],
+    "relationship_properties": [
+        {
+            "relationship": "ADMINISTERED_BY",
+            "properties": [
+                "source",
+                "dataset",
+                "evidence_verified",
+                "extraction_method",
+                "validation_status",
+                "evidence",
+                "source_field_matched",
+                "semantic_verified"
+            ]
+        },
+        {
+            "relationship": "APPLY_TO",
+            "properties": [
+                "source",
+                "dataset",
+                "evidence_verified",
+                "extraction_method",
+                "validation_status",
+                "evidence"
+            ]
+        },
+        {
+            "relationship": "AVAILABLE_IN",
+            "properties": [
+                "source",
+                "dataset",
+                "evidence_verified",
+                "extraction_method",
+                "validation_status",
+                "evidence"
+            ]
+        },
+        {
+            "relationship": "BENEFITS",
+            "properties": [
+                "source",
+                "dataset",
+                "evidence_verified",
+                "extraction_method",
+                "validation_status",
+                "evidence"
+            ]
+        },
+        {
+            "relationship": "HAS_ELIGIBILITY",
+            "properties": [
+                "source",
+                "dataset",
+                "evidence_verified",
+                "extraction_method",
+                "validation_status",
+                "evidence"
+            ]
+        },
+        {
+            "relationship": "HAS_FUNDING",
+            "properties": [
+                "source",
+                "dataset",
+                "evidence_verified",
+                "extraction_method",
+                "validation_status",
+                "evidence"
+            ]
+        },
+        {
+            "relationship": "PRIORITIZES",
+            "properties": [
+                "source",
+                "dataset",
+                "evidence_verified",
+                "extraction_method",
+                "validation_status",
+                "evidence"
+            ]
+        },
+        {
+            "relationship": "PROVIDES_BENEFIT",
+            "properties": [
+                "source",
+                "dataset",
+                "evidence_verified",
+                "extraction_method",
+                "validation_status",
+                "evidence"
+            ]
+        },
+        {
+            "relationship": "SPONSORED_BY",
+            "properties": [
+                "source",
+                "dataset",
+                "evidence_verified",
+                "extraction_method",
+                "validation_status",
+                "evidence"
+            ]
+        },
+        {
+            "relationship": "TARGETS_CROP",
+            "properties": [
+                "source",
+                "dataset",
+                "evidence_verified",
+                "extraction_method",
+                "validation_status",
+                "evidence"
+            ]
+        }
+    ],
+    "districts": [
+        {
+            "district": "251 backward blocks",
+            "normalized_name": "251 backward blocks"
+        },
+        {
+            "district": "All TANSIDCO Industrial Estates",
+            "normalized_name": "all tansidco industrial estates"
+        },
+        {
+            "district": "Chennai",
+            "normalized_name": "chennai"
+        },
+        {
+            "district": "Coimbatore",
+            "normalized_name": "coimbatore"
+        },
+        {
+            "district": "Dharmapuri",
+            "normalized_name": "dharmapuri"
+        },
+        {
+            "district": "Dindigul",
+            "normalized_name": "dindigul"
+        },
+        {
+            "district": "Erode",
+            "normalized_name": "erode"
+        },
+        {
+            "district": "Krishnagiri",
+            "normalized_name": "krishnagiri"
+        },
+        {
+            "district": "Madurai",
+            "normalized_name": "madurai"
+        },
+        {
+            "district": "Namakkal",
+            "normalized_name": "namakkal"
+        },
+        {
+            "district": "Perambalur",
+            "normalized_name": "perambalur"
+        },
+        {
+            "district": "Pudukkottai",
+            "normalized_name": "pudukkottai"
+        },
+        {
+            "district": "Salem",
+            "normalized_name": "salem"
+        },
+        {
+            "district": "Sivagangai",
+            "normalized_name": "sivagangai"
+        },
+        {
+            "district": "Theni",
+            "normalized_name": "theni"
+        },
+        {
+            "district": "Thoothukudi",
+            "normalized_name": "thoothukudi"
+        },
+        {
+            "district": "Tirunelveli",
+            "normalized_name": "tirunelveli"
+        },
+        {
+            "district": "Trichy",
+            "normalized_name": "trichy"
+        },
+        {
+            "district": "Vellore",
+            "normalized_name": "vellore"
+        },
+        {
+            "district": "Villupuram",
+            "normalized_name": "villupuram"
+        },
+        {
+            "district": "Virudhunagar",
+            "normalized_name": "virudhunagar"
+        }
+    ],
+    "benefits": [
+        {
+            "benefit": "Compact Block Demonstration of 5 Ha. each"
+        },
+        {
+            "benefit": "Distribution of Certified seeds"
+        },
+        {
+            "benefit": "Distribution of Gypsum"
+        },
+        {
+            "benefit": "Distribution of Plant Protection Equipment"
+        },
+        {
+            "benefit": "Distribution of Rhizobium Packets"
+        },
+        {
+            "benefit": "Grants"
+        },
+        {
+            "benefit": "Incentives"
+        },
+        {
+            "benefit": "Organizing Integrated Pest Management Demonstration of 10 ha each"
+        },
+        {
+            "benefit": "Production of Foundation and Certified Seeds"
+        },
+        {
+            "benefit": "Rs.20,000/- per meeting"
+        },
+        {
+            "benefit": "Rs.400/- per group"
+        },
+        {
+            "benefit": "Rs.4000/- per group"
+        },
+        {
+            "benefit": "Rs.5000 per group"
+        },
+        {
+            "benefit": "Subsidy"
+        }
+    ]
+}

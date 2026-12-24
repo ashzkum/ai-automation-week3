@@ -1,0 +1,21 @@
+{
+    "total_documents": 53,
+    "processed_schemes": 53,
+    "failed_schemes": 0,
+    "total_entities": 585,
+    "total_rejected": 96,
+    "total_recovered": 16,
+    "entity_distribution": {
+        "Department": 53,
+        "Scheme": 53,
+        "Sponsor": 51,
+        "Funding": 55,
+        "Beneficiary": 53,
+        "Benefit": 64,
+        "Eligibility": 62,
+        "District": 76,
+        "ApplicationAuthority": 56,
+        "PriorityGroup": 38,
+        "Crop": 24
+    }
+}

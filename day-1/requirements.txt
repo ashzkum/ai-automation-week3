@@ -1,0 +1,11 @@
+
+streamlit
+langchain
+langchain-core
+langchain-openai
+neo4j
+python-dotenv
+pydantic
+certifi
+requests
+beautifulsoup4

@@ -1,0 +1,19 @@
+{
+    "total_schemes": 53,
+    "processed_schemes": 53,
+    "total_relationships": 600,
+    "rejected_relationships": 0,
+    "duplicate_relationships": 0,
+    "relationship_distribution": {
+        "ADMINISTERED_BY": 53,
+        "SPONSORED_BY": 53,
+        "HAS_FUNDING": 55,
+        "BENEFITS": 53,
+        "PROVIDES_BENEFIT": 64,
+        "HAS_ELIGIBILITY": 62,
+        "AVAILABLE_IN": 76,
+        "APPLY_TO": 122,
+        "PRIORITIZES": 38,
+        "TARGETS_CROP": 24
+    }
+}

@@ -1,0 +1,4358 @@
+[
+    {
+        "scheme_name": "Training to Farmers",
+        "scheme_id": "MTU2Ng==",
+        "source": "https://www.tn.gov.in/scheme_details.php?id=MTU2Ng==",
+        "raw_entity_count": 32,
+        "validated_entity_count": 29,
+        "rejected_entity_count": 3,
+        "recovered_entity_count": 0,
+        "entities": [
+            {
+                "name": "Agriculture - Farmers Welfare Department",
+                "type": "Department",
+                "evidence": "Concerned Department: Agriculture - Farmers Welfare Department"
+            },
+            {
+                "name": "Training to Farmers",
+                "type": "Scheme",
+                "evidence": "Scheme Title/Name: Training to Farmers"
+            },
+            {
+                "name": "State",
+                "type": "Sponsor",
+                "evidence": "Sponsered By: State"
+            },
+            {
+                "name": "Rs.300 per farmer for 2 days",
+                "type": "Funding",
+                "evidence": "Funding Pattern: Rs.300 per farmer for 2 days."
+            },
+            {
+                "name": "Farmers",
+                "type": "Beneficiary",
+                "evidence": "Beneficiaries: Farmers"
+            },
+            {
+                "name": "Grants",
+                "type": "Benefit",
+                "evidence": "Types of Benefits: Grants"
+            },
+            {
+                "name": "maize growing farmers",
+                "type": "Eligibility",
+                "evidence": "All maize growing farmers are eligible to avail of the subsidy under this scheme"
+            },
+            {
+                "name": "Coimbatore",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Dindigul",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Erode",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Dharmapuri",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Krishnagiri",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Namakkal",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Perambalur",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Virudhunagar",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Theni",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Villupuram",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Vellore",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Salem",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Pudukkottai",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Madurai",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Sivagangai",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Trichy",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Tirunelveli",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Thoothukudi",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Assistant Agricultural officer at the Village Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The application is to be submitted to: Assistant Agricultural officer at the Village Level"
+            },
+            {
+                "name": "Small/Marginal farmers",
+                "type": "PriorityGroup",
+                "evidence": "Preference will be given to Small/Marginal farmers"
+            },
+            {
+                "name": "SC/ST farmers",
+                "type": "PriorityGroup",
+                "evidence": "24% flow to SC/ST farmers will be ensured"
+            },
+            {
+                "name": "women farmers/ women groups",
+                "type": "PriorityGroup",
+                "evidence": "20% flow to women farmers/ women groups"
+            }
+        ],
+        "rejected_entities": [
+            {
+                "entity": {
+                    "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "The application is to be submitted to: Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "The Assistant Director of Agriculture at the Block Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "The application is to be submitted to: The Assistant Director of Agriculture at the Block Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "The Joint Director of Agriculture at the District Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "The application is to be submitted to: The Joint Director of Agriculture at the District Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            }
+        ]
+    },
+    {
+        "scheme_name": "Production of Foundation and Certified Seeds",
+        "scheme_id": "ODAz",
+        "source": "https://www.tn.gov.in/scheme_details.php?id=ODAz",
+        "raw_entity_count": 11,
+        "validated_entity_count": 8,
+        "rejected_entity_count": 3,
+        "recovered_entity_count": 0,
+        "entities": [
+            {
+                "name": "Production of Foundation and Certified Seeds",
+                "type": "Scheme",
+                "evidence": "Scheme Title/Name: Production of Foundation and Certified Seeds"
+            },
+            {
+                "name": "Agriculture - Farmers Welfare Department",
+                "type": "Department",
+                "evidence": "Concerned Department: Agriculture - Farmers Welfare Department"
+            },
+            {
+                "name": "State",
+                "type": "Sponsor",
+                "evidence": "Sponsered By: State"
+            },
+            {
+                "name": "Farmers",
+                "type": "Beneficiary",
+                "evidence": "Beneficiaries: Farmers"
+            },
+            {
+                "name": "Subsidy",
+                "type": "Benefit",
+                "evidence": "Types of Benefits: Subsidy"
+            },
+            {
+                "name": "Rs.1000 per quintal",
+                "type": "Funding",
+                "evidence": "Funding Pattern: Rs.1000 per quintal"
+            },
+            {
+                "name": "Assistant Agricultural officer at the Village Level",
+                "type": "ApplicationAuthority",
+                "evidence": "Application is to be submitted to: Assistant Agricultural officer at the Village Level"
+            },
+            {
+                "name": "Those farmers who produce and supply Foundation and Certified Class seeds to the Department",
+                "type": "Eligibility",
+                "evidence": "Those farmers who produce and supply Foundation and Certified Class seeds to the Department are elligible to avail of the benefit"
+            }
+        ],
+        "rejected_entities": [
+            {
+                "entity": {
+                    "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "Application is to be submitted to: Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "The Assistant Director of Agriculture at the Block Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "Application is to be submitted to: The Assistant Director of Agriculture at the Block Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "The Joint Director of Agriculture at the District Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "Application is to be submitted to: The Joint Director of Agriculture at the District Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            }
+        ]
+    },
+    {
+        "scheme_name": "Distribution of Nuclear Poly Hedrosis Virus",
+        "scheme_id": "MTI4MA==",
+        "source": "https://www.tn.gov.in/scheme_details.php?id=MTI4MA==",
+        "raw_entity_count": 14,
+        "validated_entity_count": 12,
+        "rejected_entity_count": 3,
+        "recovered_entity_count": 1,
+        "entities": [
+            {
+                "name": "Agriculture - Farmers Welfare Department",
+                "type": "Department",
+                "evidence": "Concerned Department: Agriculture - Farmers Welfare Department"
+            },
+            {
+                "name": "Distribution of Nuclear Poly Hedrosis Virus",
+                "type": "Scheme",
+                "evidence": "Scheme Title/Name: Distribution of Nuclear Poly Hedrosis Virus"
+            },
+            {
+                "name": "State",
+                "type": "Sponsor",
+                "evidence": "Sponsered By: State"
+            },
+            {
+                "name": "Rs. 250/- ha.",
+                "type": "Funding",
+                "evidence": "50% cost of input limited to Rs. 250/- ha."
+            },
+            {
+                "name": "Farmers",
+                "type": "Beneficiary",
+                "evidence": "Beneficiaries: Farmers"
+            },
+            {
+                "name": "Subsidy",
+                "type": "Benefit",
+                "evidence": "Types of Benefits: Subsidy"
+            },
+            {
+                "name": "All farmers who raise seed farms with Pulses crop are eligible to avail the subsidy subject to availability of funds.",
+                "type": "Eligibility",
+                "evidence": "All farmers who raise seed farms with Pulses crop are eligible to avail the subsidy subject to availability of funds."
+            },
+            {
+                "name": "Pulses",
+                "type": "Crop",
+                "evidence": "All farmers who raise seed farms with Pulses crop are eligible to avail the subsidy subject to availability of funds."
+            },
+            {
+                "name": "Assistant Agricultural officer at the Village Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Application is to be submitted to: Assistant Agricultural officer at the Village Level"
+            },
+            {
+                "name": "SC/ST",
+                "type": "PriorityGroup",
+                "evidence": "SC/ST 24%, Farm Women 20%"
+            },
+            {
+                "name": "Farm Women",
+                "type": "PriorityGroup",
+                "evidence": "SC/ST 24%, Farm Women 20%"
+            },
+            {
+                "name": "farmers who raise seed farms with Pulses crop",
+                "type": "Eligibility",
+                "evidence": "All farmers who raise seed farms with Pulses crop are eligible"
+            }
+        ],
+        "rejected_entities": [
+            {
+                "entity": {
+                    "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "The Application is to be submitted to: Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "The Assistant Director of Agriculture at the Block Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "The Application is to be submitted to: The Assistant Director of Agriculture at the Block Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "The Joint Director of Agriculture at the District Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "The Application is to be submitted to: The Joint Director of Agriculture at the District Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            }
+        ]
+    },
+    {
+        "scheme_name": "Distribution of Rhizobium Packets - Oilseeds",
+        "scheme_id": "MTQ1MQ==",
+        "source": "https://www.tn.gov.in/scheme_details.php?id=MTQ1MQ==",
+        "raw_entity_count": 11,
+        "validated_entity_count": 8,
+        "rejected_entity_count": 3,
+        "recovered_entity_count": 0,
+        "entities": [
+            {
+                "name": "Agriculture - Farmers Welfare Department",
+                "type": "Department",
+                "evidence": "Concerned Department: Agriculture - Farmers Welfare Department"
+            },
+            {
+                "name": "Distribution of Rhizobium Packets - Oilseeds",
+                "type": "Scheme",
+                "evidence": "Scheme Title/Name: Distribution of Rhizobium Packets - Oilseeds"
+            },
+            {
+                "name": "State",
+                "type": "Sponsor",
+                "evidence": "Sponsered By: State"
+            },
+            {
+                "name": "50% on the cost or Rs.100/-per ha whichever is less",
+                "type": "Funding",
+                "evidence": "A subsidy of 50% on the cost or Rs.100/-per ha whichever is less"
+            },
+            {
+                "name": "Farmers",
+                "type": "Beneficiary",
+                "evidence": "Beneficiaries: Farmers"
+            },
+            {
+                "name": "Subsidy",
+                "type": "Benefit",
+                "evidence": "Types of Benefits: Subsidy"
+            },
+            {
+                "name": "Those farmers who produce and supply Foundation and Certified Class seeds to the Department",
+                "type": "Eligibility",
+                "evidence": "Those farmers who produce and supply Foundation and Certified Class seeds to the Department are elligible to avail of the benefit"
+            },
+            {
+                "name": "Assistant Agricultural officer at the Village Level",
+                "type": "ApplicationAuthority",
+                "evidence": "Application is to be submitted to: Assistant Agricultural officer at the Village Level"
+            }
+        ],
+        "rejected_entities": [
+            {
+                "entity": {
+                    "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "Application is to be submitted to: Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "The Assistant Director of Agriculture at the Block Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "Application is to be submitted to: The Assistant Director of Agriculture at the Block Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "The Joint Director of Agriculture at the District Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "Application is to be submitted to: The Joint Director of Agriculture at the District Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            }
+        ]
+    },
+    {
+        "scheme_name": "Livelihood activities for asset less persons-2012",
+        "scheme_id": "NDQw",
+        "source": "https://www.tn.gov.in/scheme_details.php?id=NDQw",
+        "raw_entity_count": 6,
+        "validated_entity_count": 6,
+        "rejected_entity_count": 0,
+        "recovered_entity_count": 0,
+        "entities": [
+            {
+                "name": "Agriculture - Farmers Welfare Department",
+                "type": "Department",
+                "evidence": "Concerned Department: Agriculture - Farmers Welfare Department"
+            },
+            {
+                "name": "Livelihood activities for asset less persons-2012",
+                "type": "Scheme",
+                "evidence": "Scheme Title/Name: Livelihood activities for asset less persons-2012"
+            },
+            {
+                "name": "State",
+                "type": "Sponsor",
+                "evidence": "Sponsered By: State"
+            },
+            {
+                "name": "Farmers",
+                "type": "Beneficiary",
+                "evidence": "Beneficiaries: Farmers"
+            },
+            {
+                "name": "Subsidy",
+                "type": "Benefit",
+                "evidence": "Types of Benefits: Subsidy"
+            },
+            {
+                "name": "600",
+                "type": "Funding",
+                "evidence": "Subsidy-600/ Ha"
+            }
+        ],
+        "rejected_entities": []
+    },
+    {
+        "scheme_name": "Infrastructure subsidy for Privately Developed Industrial Estates.",
+        "scheme_id": "MTY4",
+        "source": "https://www.tn.gov.in/scheme_details.php?id=MTY4",
+        "raw_entity_count": 8,
+        "validated_entity_count": 8,
+        "rejected_entity_count": 0,
+        "recovered_entity_count": 0,
+        "entities": [
+            {
+                "name": "Agriculture - Farmers Welfare Department",
+                "type": "Department",
+                "evidence": "Concerned Department: Agriculture - Farmers Welfare Department"
+            },
+            {
+                "name": "Infrastructure subsidy for Privately Developed Industrial Estates",
+                "type": "Scheme",
+                "evidence": "Scheme Title/Name: Infrastructure subsidy for Privately Developed Industrial Estates."
+            },
+            {
+                "name": "State",
+                "type": "Sponsor",
+                "evidence": "Sponsered By: State"
+            },
+            {
+                "name": "20% of the cost of approved infrastructure items",
+                "type": "Funding",
+                "evidence": "Funding Pattern: 20% of the cost of approved infrastructure items"
+            },
+            {
+                "name": "Farmers",
+                "type": "Beneficiary",
+                "evidence": "Beneficiaries: Farmers"
+            },
+            {
+                "name": "Incentives",
+                "type": "Benefit",
+                "evidence": "Types of Benefits: Incentives"
+            },
+            {
+                "name": "Outside a radius of 30 kms from Chennai City Centre",
+                "type": "Eligibility",
+                "evidence": "Description: Outside a radius of 30 kms from Chennai City Centre"
+            },
+            {
+                "name": "SIPCOT",
+                "type": "ApplicationAuthority",
+                "evidence": "How To avail: To apply to SIPCOT"
+            }
+        ],
+        "rejected_entities": []
+    },
+    {
+        "scheme_name": "Production of Foundation Seeds",
+        "scheme_id": "MTQ1Mg==",
+        "source": "https://www.tn.gov.in/scheme_details.php?id=MTQ1Mg==",
+        "raw_entity_count": 14,
+        "validated_entity_count": 12,
+        "rejected_entity_count": 3,
+        "recovered_entity_count": 1,
+        "entities": [
+            {
+                "name": "Production of Foundation Seeds",
+                "type": "Scheme",
+                "evidence": "Scheme Title/Name: Production of Foundation Seeds"
+            },
+            {
+                "name": "Agriculture - Farmers Welfare Department",
+                "type": "Department",
+                "evidence": "Concerned Department: Agriculture - Farmers Welfare Department"
+            },
+            {
+                "name": "State",
+                "type": "Sponsor",
+                "evidence": "Sponsered By: State"
+            },
+            {
+                "name": "Farmers",
+                "type": "Beneficiary",
+                "evidence": "Beneficiaries: Farmers"
+            },
+            {
+                "name": "Subsidy",
+                "type": "Benefit",
+                "evidence": "Types of Benefits: Subsidy"
+            },
+            {
+                "name": "Rs.1000/- per quintal",
+                "type": "Funding",
+                "evidence": "Funding Pattern: Rs.1000/- per quintal"
+            },
+            {
+                "name": "SC/ST",
+                "type": "PriorityGroup",
+                "evidence": "SC/ST 24%, Farm Women 20%"
+            },
+            {
+                "name": "Farm Women",
+                "type": "PriorityGroup",
+                "evidence": "SC/ST 24%, Farm Women 20%"
+            },
+            {
+                "name": "Pulses",
+                "type": "Crop",
+                "evidence": "All farmers who raise seed farms with Pulses crop are eligible to avail the subsidy subject to availability of funds."
+            },
+            {
+                "name": "Assistant Agricultural officer at the Village Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Application is to be submitted to: Assistant Agricultural officer at the Village Level"
+            },
+            {
+                "name": "All farmers who raise seed farms with Pulses crop are eligible to avail the subsidy subject to availability of funds.",
+                "type": "Eligibility",
+                "evidence": "All farmers who raise seed farms with Pulses crop are eligible to avail the subsidy subject to availability of funds."
+            },
+            {
+                "name": "farmers who raise seed farms with Pulses crop",
+                "type": "Eligibility",
+                "evidence": "All farmers who raise seed farms with Pulses crop are eligible"
+            }
+        ],
+        "rejected_entities": [
+            {
+                "entity": {
+                    "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "The Application is to be submitted to: Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "The Assistant Director of Agriculture at the Block Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "The Application is to be submitted to: The Assistant Director of Agriculture at the Block Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "The Joint Director of Agriculture at the District Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "The Application is to be submitted to: The Joint Director of Agriculture at the District Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            }
+        ]
+    },
+    {
+        "scheme_name": "Distribution of Gypsum",
+        "scheme_id": "MTQ5MQ==",
+        "source": "https://www.tn.gov.in/scheme_details.php?id=MTQ5MQ==",
+        "raw_entity_count": 14,
+        "validated_entity_count": 12,
+        "rejected_entity_count": 3,
+        "recovered_entity_count": 1,
+        "entities": [
+            {
+                "name": "Agriculture - Farmers Welfare Department",
+                "type": "Department",
+                "evidence": "Concerned Department: Agriculture - Farmers Welfare Department"
+            },
+            {
+                "name": "Distribution of Gypsum",
+                "type": "Scheme",
+                "evidence": "Scheme Title/Name: Distribution of Gypsum"
+            },
+            {
+                "name": "State",
+                "type": "Sponsor",
+                "evidence": "Sponsered By: State"
+            },
+            {
+                "name": "50% on the cost of Material plus transport limited to Rs. 750/- per Ha.",
+                "type": "Funding",
+                "evidence": "Funding Pattern: 50% on the cost of Material plus transport limited to Rs. 750/- per Ha."
+            },
+            {
+                "name": "Farmers",
+                "type": "Beneficiary",
+                "evidence": "Beneficiaries: Farmers"
+            },
+            {
+                "name": "Subsidy",
+                "type": "Benefit",
+                "evidence": "Types of Benefits: Subsidy"
+            },
+            {
+                "name": "All farmers who raise seed farms with Pulses crop are eligible to avail the subsidy subject to availability of funds.",
+                "type": "Eligibility",
+                "evidence": "All farmers who raise seed farms with Pulses crop are eligible to avail the subsidy subject to availability of funds."
+            },
+            {
+                "name": "Pulses",
+                "type": "Crop",
+                "evidence": "All farmers who raise seed farms with Pulses crop are eligible to avail the subsidy subject to availability of funds."
+            },
+            {
+                "name": "Assistant Agricultural officer at the Village Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Application is to be submitted to: Assistant Agricultural officer at the Village Level"
+            },
+            {
+                "name": "SC/ST",
+                "type": "PriorityGroup",
+                "evidence": "SC/ST 24%, Farm Women 20%"
+            },
+            {
+                "name": "Farm Women",
+                "type": "PriorityGroup",
+                "evidence": "SC/ST 24%, Farm Women 20%"
+            },
+            {
+                "name": "farmers who raise seed farms with Pulses crop",
+                "type": "Eligibility",
+                "evidence": "All farmers who raise seed farms with Pulses crop are eligible"
+            }
+        ],
+        "rejected_entities": [
+            {
+                "entity": {
+                    "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "The Application is to be submitted to: Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "The Assistant Director of Agriculture at the Block Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "The Application is to be submitted to: The Assistant Director of Agriculture at the Block Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "The Joint Director of Agriculture at the District Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "The Application is to be submitted to: The Joint Director of Agriculture at the District Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            }
+        ]
+    },
+    {
+        "scheme_name": "Distribution of manually operated Plant Protection Equipment",
+        "scheme_id": "MTQzNw==",
+        "source": "https://www.tn.gov.in/scheme_details.php?id=MTQzNw==",
+        "raw_entity_count": 15,
+        "validated_entity_count": 13,
+        "rejected_entity_count": 3,
+        "recovered_entity_count": 1,
+        "entities": [
+            {
+                "name": "Distribution of manually operated Plant Protection Equipment",
+                "type": "Scheme",
+                "evidence": "Scheme Title/Name: Distribution of manually operated Plant Protection Equipment"
+            },
+            {
+                "name": "Agriculture - Farmers Welfare Department",
+                "type": "Department",
+                "evidence": "Concerned Department: Agriculture - Farmers Welfare Department"
+            },
+            {
+                "name": "State",
+                "type": "Sponsor",
+                "evidence": "Sponsered By: State"
+            },
+            {
+                "name": "Farmers",
+                "type": "Beneficiary",
+                "evidence": "Beneficiaries: Farmers"
+            },
+            {
+                "name": "Subsidy",
+                "type": "Benefit",
+                "evidence": "Types of Benefits: Subsidy"
+            },
+            {
+                "name": "50%",
+                "type": "Funding",
+                "evidence": "A subsidy of 50% on the cost of equipment or Rs. 800/- whichever is less"
+            },
+            {
+                "name": "Rs. 800/-",
+                "type": "Funding",
+                "evidence": "A subsidy of 50% on the cost of equipment or Rs. 800/- whichever is less"
+            },
+            {
+                "name": "Pulses",
+                "type": "Crop",
+                "evidence": "All farmers who raise seed farms with Pulses crop are eligible to avail the subsidy subject to availability of funds."
+            },
+            {
+                "name": "Assistant Agricultural officer at the Village Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Application is to be submitted to: Assistant Agricultural officer at the Village Level"
+            },
+            {
+                "name": "All farmers who raise seed farms with Pulses crop",
+                "type": "Eligibility",
+                "evidence": "All farmers who raise seed farms with Pulses crop are eligible to avail the subsidy subject to availability of funds."
+            },
+            {
+                "name": "SC/ST",
+                "type": "PriorityGroup",
+                "evidence": "SC/ST 24%"
+            },
+            {
+                "name": "Farm Women",
+                "type": "PriorityGroup",
+                "evidence": "Farm Women 20%"
+            },
+            {
+                "name": "farmers who raise seed farms with Pulses crop",
+                "type": "Eligibility",
+                "evidence": "All farmers who raise seed farms with Pulses crop are eligible"
+            }
+        ],
+        "rejected_entities": [
+            {
+                "entity": {
+                    "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "The Application is to be submitted to: Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "The Assistant Director of Agriculture at the Block Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "The Application is to be submitted to: The Assistant Director of Agriculture at the Block Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "The Joint Director of Agriculture at the District Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "The Application is to be submitted to: The Joint Director of Agriculture at the District Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            }
+        ]
+    },
+    {
+        "scheme_name": "Pipes carrying water from source to field - Pulses ISPOM",
+        "scheme_id": "MTMxNA==",
+        "source": "https://www.tn.gov.in/scheme_details.php?id=MTMxNA==",
+        "raw_entity_count": 13,
+        "validated_entity_count": 11,
+        "rejected_entity_count": 3,
+        "recovered_entity_count": 1,
+        "entities": [
+            {
+                "name": "Pipes carrying water from source to field - Pulses ISPOM",
+                "type": "Scheme",
+                "evidence": "Scheme Title/Name: Pipes carrying water from source to field - Pulses ISPOM"
+            },
+            {
+                "name": "Agriculture - Farmers Welfare Department",
+                "type": "Department",
+                "evidence": "Concerned Department: Agriculture - Farmers Welfare Department"
+            },
+            {
+                "name": "State",
+                "type": "Sponsor",
+                "evidence": "Sponsered By: State"
+            },
+            {
+                "name": "Farmers",
+                "type": "Beneficiary",
+                "evidence": "Beneficiaries: Farmers"
+            },
+            {
+                "name": "Subsidy",
+                "type": "Benefit",
+                "evidence": "Types of Benefits: Subsidy"
+            },
+            {
+                "name": "50% cost or Rs.15000",
+                "type": "Funding",
+                "evidence": "Funding Pattern: Subsidy of 50% cost or Rs.15000 for water carrying pipes upto 800m and all types of pipes(PVC HDPE etc.,) and all size as per the requirement of the farmer."
+            },
+            {
+                "name": "Assistant Agricultural officer at the Village Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Application is to be submitted to: Assistant Agricultural officer at the Village Level"
+            },
+            {
+                "name": "All farmers",
+                "type": "Eligibility",
+                "evidence": "All farmers are eligible limited to target"
+            },
+            {
+                "name": "SC/ST farmers",
+                "type": "PriorityGroup",
+                "evidence": "24% flow to SC/ST farmers will be ensured"
+            },
+            {
+                "name": "women farmers/ women groups",
+                "type": "PriorityGroup",
+                "evidence": "20% flow to women farmers/ women groups"
+            },
+            {
+                "name": "farmers",
+                "type": "Eligibility",
+                "evidence": "All farmers are eligible"
+            }
+        ],
+        "rejected_entities": [
+            {
+                "entity": {
+                    "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "The Application is to be submitted to: Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "The Assistant Director of Agriculture at the Block Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "The Application is to be submitted to: The Assistant Director of Agriculture at the Block Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "The Joint Director of Agriculture at the District Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "The Application is to be submitted to: The Joint Director of Agriculture at the District Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            }
+        ]
+    },
+    {
+        "scheme_name": "Technology Development Fund for evolving cleaner and / or energy efficient or IT enabled technologies for Micro, Small & Medium Manufacturing Sector.",
+        "scheme_id": "Mjg=",
+        "source": "https://www.tn.gov.in/scheme_details.php?id=Mjg=",
+        "raw_entity_count": 7,
+        "validated_entity_count": 7,
+        "rejected_entity_count": 0,
+        "recovered_entity_count": 0,
+        "entities": [
+            {
+                "name": "Agriculture - Farmers Welfare Department",
+                "type": "Department",
+                "evidence": "Concerned Department: Agriculture - Farmers Welfare Department"
+            },
+            {
+                "name": "Technology Development Fund for evolving cleaner and / or energy efficient or IT enabled technologies for Micro, Small & Medium Manufacturing Sector",
+                "type": "Scheme",
+                "evidence": "Scheme Title/Name: Technology Development Fund for evolving cleaner and / or energy efficient or IT enabled technologies for Micro, Small & Medium Manufacturing Sector."
+            },
+            {
+                "name": "State",
+                "type": "Sponsor",
+                "evidence": "Sponsered By: State"
+            },
+            {
+                "name": "50% of the project cost",
+                "type": "Funding",
+                "evidence": "Funding Pattern: 50% of the project cost"
+            },
+            {
+                "name": "Manufacturers",
+                "type": "Beneficiary",
+                "evidence": "Beneficiaries: Manufacturers"
+            },
+            {
+                "name": "Subsidy",
+                "type": "Benefit",
+                "evidence": "Types of Benefits: Subsidy"
+            },
+            {
+                "name": "Anywhere in the State",
+                "type": "Eligibility",
+                "evidence": "Description: Anywhere in the State"
+            }
+        ],
+        "rejected_entities": []
+    },
+    {
+        "scheme_name": "Distribution of Rhizobium",
+        "scheme_id": "OTE2",
+        "source": "https://www.tn.gov.in/scheme_details.php?id=OTE2",
+        "raw_entity_count": 13,
+        "validated_entity_count": 11,
+        "rejected_entity_count": 3,
+        "recovered_entity_count": 1,
+        "entities": [
+            {
+                "name": "Distribution of Rhizobium",
+                "type": "Scheme",
+                "evidence": "Scheme Title/Name: Distribution of Rhizobium"
+            },
+            {
+                "name": "Agriculture - Farmers Welfare Department",
+                "type": "Department",
+                "evidence": "Concerned Department: Agriculture - Farmers Welfare Department"
+            },
+            {
+                "name": "State",
+                "type": "Sponsor",
+                "evidence": "Sponsered By: State"
+            },
+            {
+                "name": "Farmers",
+                "type": "Beneficiary",
+                "evidence": "Beneficiaries: Farmers"
+            },
+            {
+                "name": "Subsidy",
+                "type": "Benefit",
+                "evidence": "Types of Benefits: Subsidy"
+            },
+            {
+                "name": "50% on the cost of Rhizobium or Rs.100/- per ha. whichever is less.",
+                "type": "Funding",
+                "evidence": "Funding Pattern: 50% on the cost of Rhizobium or Rs.100/- per ha. whichever is less."
+            },
+            {
+                "name": "Assistant Agricultural officer at the Village Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Application is to be submitted to: Assistant Agricultural officer at the Village Level"
+            },
+            {
+                "name": "All farmers who raise seed farms with Pulses crop are eligible to avail the subsidy subject to availability of funds.",
+                "type": "Eligibility",
+                "evidence": "All farmers who raise seed farms with Pulses crop are eligible to avail the subsidy subject to availability of funds."
+            },
+            {
+                "name": "SC/ST",
+                "type": "PriorityGroup",
+                "evidence": "SC/ST 24%"
+            },
+            {
+                "name": "Farm Women",
+                "type": "PriorityGroup",
+                "evidence": "Farm Women 20%"
+            },
+            {
+                "name": "farmers who raise seed farms with Pulses crop",
+                "type": "Eligibility",
+                "evidence": "All farmers who raise seed farms with Pulses crop are eligible"
+            }
+        ],
+        "rejected_entities": [
+            {
+                "entity": {
+                    "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "The Application is to be submitted to: Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "The Assistant Director of Agriculture at the Block Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "The Application is to be submitted to: The Assistant Director of Agriculture at the Block Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "The Joint Director of Agriculture at the District Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "The Application is to be submitted to: The Joint Director of Agriculture at the District Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            }
+        ]
+    },
+    {
+        "scheme_name": "Distribution of Soil Health card",
+        "scheme_id": "MTQzOA==",
+        "source": "https://www.tn.gov.in/scheme_details.php?id=MTQzOA==",
+        "raw_entity_count": 7,
+        "validated_entity_count": 7,
+        "rejected_entity_count": 0,
+        "recovered_entity_count": 0,
+        "entities": [
+            {
+                "name": "Distribution of Soil Health card",
+                "type": "Scheme",
+                "evidence": "Scheme Title/Name: Distribution of Soil Health card"
+            },
+            {
+                "name": "Agriculture - Farmers Welfare Department",
+                "type": "Department",
+                "evidence": "Concerned Department: Agriculture - Farmers Welfare Department"
+            },
+            {
+                "name": "State",
+                "type": "Sponsor",
+                "evidence": "Sponsered By: State"
+            },
+            {
+                "name": "Farmers",
+                "type": "Beneficiary",
+                "evidence": "Beneficiaries: Farmers"
+            },
+            {
+                "name": "Subsidy",
+                "type": "Benefit",
+                "evidence": "Types of Benefits: Subsidy"
+            },
+            {
+                "name": "Rs.5/-",
+                "type": "Funding",
+                "evidence": "paying prescribed fee of Rs.5/- each for Macro and Micro nutrient testing"
+            },
+            {
+                "name": "Soil health card",
+                "type": "Eligibility",
+                "evidence": "Soil health card will be distributed to all the farmers who have offered the soil sample for testing"
+            }
+        ],
+        "rejected_entities": []
+    },
+    {
+        "scheme_name": "Rebate/ Reimbursement of Stamp duty & Registration charges for Micro and Small Enterprises",
+        "scheme_id": "Nw==",
+        "source": "https://www.tn.gov.in/scheme_details.php?id=Nw==",
+        "raw_entity_count": 8,
+        "validated_entity_count": 7,
+        "rejected_entity_count": 1,
+        "recovered_entity_count": 0,
+        "entities": [
+            {
+                "name": "Agriculture - Farmers Welfare Department",
+                "type": "Department",
+                "evidence": "Concerned Department: Agriculture - Farmers Welfare Department"
+            },
+            {
+                "name": "Rebate/ Reimbursement of Stamp duty & Registration charges for Micro and Small Enterprises",
+                "type": "Scheme",
+                "evidence": "Scheme Title/Name: Rebate/ Reimbursement of Stamp duty & Registration charges for Micro and Small Enterprises"
+            },
+            {
+                "name": "State",
+                "type": "Sponsor",
+                "evidence": "Sponsered By: State"
+            },
+            {
+                "name": "50% of stamp duty and registration charges",
+                "type": "Funding",
+                "evidence": "Funding Pattern: 50% of stamp duty and registration charges"
+            },
+            {
+                "name": "Manufacturers",
+                "type": "Beneficiary",
+                "evidence": "Beneficiaries: Manufacturers"
+            },
+            {
+                "name": "Incentives",
+                "type": "Benefit",
+                "evidence": "Types of Benefits: Incentives"
+            },
+            {
+                "name": "251 backward blocks",
+                "type": "District",
+                "evidence": "251 backward blocks as listed in Annexure I"
+            }
+        ],
+        "rejected_entities": [
+            {
+                "entity": {
+                    "name": "All new Micro and Small Enterprises",
+                    "type": "Eligibility",
+                    "evidence": "Eligibility criteria: All new Micro and Small Enterprises"
+                },
+                "reason": "Unsupported or empty evidence"
+            }
+        ]
+    },
+    {
+        "scheme_name": "Training of Farmers on Pulses Production Technologies",
+        "scheme_id": "MTA1OQ==",
+        "source": "https://www.tn.gov.in/scheme_details.php?id=MTA1OQ==",
+        "raw_entity_count": 14,
+        "validated_entity_count": 12,
+        "rejected_entity_count": 3,
+        "recovered_entity_count": 1,
+        "entities": [
+            {
+                "name": "Training of Farmers on Pulses Production Technologies",
+                "type": "Scheme",
+                "evidence": "Scheme Title/Name: Training of Farmers on Pulses Production Technologies"
+            },
+            {
+                "name": "Agriculture - Farmers Welfare Department",
+                "type": "Department",
+                "evidence": "Concerned Department: Agriculture - Farmers Welfare Department"
+            },
+            {
+                "name": "State",
+                "type": "Sponsor",
+                "evidence": "Sponsered By: State"
+            },
+            {
+                "name": "Farmers",
+                "type": "Beneficiary",
+                "evidence": "Beneficiaries: Farmers"
+            },
+            {
+                "name": "Grants",
+                "type": "Benefit",
+                "evidence": "Types of Benefits: Grants"
+            },
+            {
+                "name": "Rs.15000",
+                "type": "Funding",
+                "evidence": "A provision of Rs.15000 per batch of 50 farmers"
+            },
+            {
+                "name": "Pulses",
+                "type": "Crop",
+                "evidence": "All farmers who raise seed farms with Pulses crop are eligible to avail the subsidy subject to availability of funds."
+            },
+            {
+                "name": "Assistant Agricultural officer at the Village Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Application is to be submitted to: Assistant Agricultural officer at the Village Level"
+            },
+            {
+                "name": "All farmers who raise seed farms with Pulses crop are eligible to avail the subsidy subject to availability of funds.",
+                "type": "Eligibility",
+                "evidence": "All farmers who raise seed farms with Pulses crop are eligible to avail the subsidy subject to availability of funds."
+            },
+            {
+                "name": "SC/ST",
+                "type": "PriorityGroup",
+                "evidence": "SC/ST 24%"
+            },
+            {
+                "name": "Farm Women",
+                "type": "PriorityGroup",
+                "evidence": "Farm Women 20%"
+            },
+            {
+                "name": "farmers who raise seed farms with Pulses crop",
+                "type": "Eligibility",
+                "evidence": "All farmers who raise seed farms with Pulses crop are eligible"
+            }
+        ],
+        "rejected_entities": [
+            {
+                "entity": {
+                    "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "The Application is to be submitted to: Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "The Assistant Director of Agriculture at the Block Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "The Application is to be submitted to: The Assistant Director of Agriculture at the Block Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "The Joint Director of Agriculture at the District Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "The Application is to be submitted to: The Joint Director of Agriculture at the District Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            }
+        ]
+    },
+    {
+        "scheme_name": "Distribution of Certified seeds - Oil Seeds",
+        "scheme_id": "OTIw",
+        "source": "https://www.tn.gov.in/scheme_details.php?id=OTIw",
+        "raw_entity_count": 11,
+        "validated_entity_count": 8,
+        "rejected_entity_count": 3,
+        "recovered_entity_count": 0,
+        "entities": [
+            {
+                "name": "Distribution of Certified seeds - Oil Seeds",
+                "type": "Scheme",
+                "evidence": "Scheme Title/Name: Distribution of Certified seeds - Oil Seeds"
+            },
+            {
+                "name": "Agriculture - Farmers Welfare Department",
+                "type": "Department",
+                "evidence": "Concerned Department: Agriculture - Farmers Welfare Department"
+            },
+            {
+                "name": "State",
+                "type": "Sponsor",
+                "evidence": "Sponsered By: State"
+            },
+            {
+                "name": "Farmers",
+                "type": "Beneficiary",
+                "evidence": "Beneficiaries: Farmers"
+            },
+            {
+                "name": "Subsidy",
+                "type": "Benefit",
+                "evidence": "Types of Benefits: Subsidy"
+            },
+            {
+                "name": "50% of the cost of seed or Rs. 1200/-perquintal whichever is less",
+                "type": "Funding",
+                "evidence": "Funding Pattern: 50% of the cost of seed or Rs. 1200/-perquintal whichever is less"
+            },
+            {
+                "name": "Assistant Agricultural officer at the Village Level",
+                "type": "ApplicationAuthority",
+                "evidence": "Application is to be submitted to: Assistant Agricultural officer at the Village Level"
+            },
+            {
+                "name": "Those farmers who produce and supply Foundation and Certified Class seeds to the Department",
+                "type": "Eligibility",
+                "evidence": "Description: Those farmers who produce and supply Foundation and Certified Class seeds to the Department are elligible to avail of the benefit"
+            }
+        ],
+        "rejected_entities": [
+            {
+                "entity": {
+                    "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "Application is to be submitted to: Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "The Assistant Director of Agriculture at the Block Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "Application is to be submitted to: The Assistant Director of Agriculture at the Block Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "The Joint Director of Agriculture at the District Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "Application is to be submitted to: The Joint Director of Agriculture at the District Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            }
+        ]
+    },
+    {
+        "scheme_name": "Under Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)",
+        "scheme_id": "MTQxMg==",
+        "source": "https://www.tn.gov.in/scheme_details.php?id=MTQxMg==",
+        "raw_entity_count": 20,
+        "validated_entity_count": 19,
+        "rejected_entity_count": 1,
+        "recovered_entity_count": 0,
+        "entities": [
+            {
+                "name": "Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)",
+                "type": "Scheme",
+                "evidence": "Scheme Title/Name: Under Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)"
+            },
+            {
+                "name": "Agriculture - Farmers Welfare Department",
+                "type": "Department",
+                "evidence": "Concerned Department: Agriculture - Farmers Welfare Department"
+            },
+            {
+                "name": "State",
+                "type": "Sponsor",
+                "evidence": "Sponsered By: State"
+            },
+            {
+                "name": "Farmers",
+                "type": "Beneficiary",
+                "evidence": "Beneficiaries: Farmers"
+            },
+            {
+                "name": "Incentives",
+                "type": "Benefit",
+                "evidence": "Types of Benefits: Incentives"
+            },
+            {
+                "name": "24% flow to SC/ST",
+                "type": "Funding",
+                "evidence": "Funding Pattern: 24% flow to SC/ST"
+            },
+            {
+                "name": "Assistant Agricultural officer",
+                "type": "ApplicationAuthority",
+                "evidence": "How To avail: Village Level Assistant Agricultural officer"
+            },
+            {
+                "name": "Assistant Seed Officer",
+                "type": "ApplicationAuthority",
+                "evidence": "Block Level Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer and Assistant Director of Agriculture"
+            },
+            {
+                "name": "Joint Director of Agriculture",
+                "type": "ApplicationAuthority",
+                "evidence": "District Level Joint Director of Agriculture"
+            },
+            {
+                "name": "Production of Foundation and Certified Seeds",
+                "type": "Benefit",
+                "evidence": "i) Production of Foundation and Certified Seeds – Seeds produced and supplied to the Department are entitled for a subsidy of 1000 per quintal."
+            },
+            {
+                "name": "Distribution of Certified seeds",
+                "type": "Benefit",
+                "evidence": "ii) Distribution of Certified seeds – 50% of the cost of seed (maximum ` 1200/- per quintal)"
+            },
+            {
+                "name": "Compact Block Demonstration of 5 Ha. each",
+                "type": "Benefit",
+                "evidence": "iii) Compact Block Demonstration of 5 Ha. each – 50% subsidy on the cost of inputs with maximum limit per Demonstration"
+            },
+            {
+                "name": "Groundnut",
+                "type": "Crop",
+                "evidence": "Groundnut - ` 4000/-"
+            },
+            {
+                "name": "Gingelly",
+                "type": "Crop",
+                "evidence": "Gingelly, - ` 1500/-"
+            },
+            {
+                "name": "Sunflower",
+                "type": "Crop",
+                "evidence": "Sunflower - ` 2500/-"
+            },
+            {
+                "name": "Distribution of Rhizobium Packets",
+                "type": "Benefit",
+                "evidence": "iv) Distribution of Rhizobium Packets – A subsidy of 50% on the cost (maximum ` 100/- per ha)"
+            },
+            {
+                "name": "Organizing Integrated Pest Management Demonstration of 10 ha each",
+                "type": "Benefit",
+                "evidence": "v) Organizing Integrated Pest Management Demonstration of 10 ha each – A provision of ` 22680/- is made towards the cost of inputs to layout the demonstration and for Training."
+            },
+            {
+                "name": "Distribution of Gypsum",
+                "type": "Benefit",
+                "evidence": "vi) Distribution of Gypsum – 50% of the cost of material plus transport charges (maximum ` 750/- per ha.)"
+            },
+            {
+                "name": "Distribution of Plant Protection Equipment",
+                "type": "Benefit",
+                "evidence": "vii) Distribution of Plant Protection Equipment – a) For Manually operated sprayers 50%subsidy in the cost of equipment (maximum ` 800/-) b) For Power operated sprayers 50%subsidy in the cost of equipment (maximum ` 2000/-)"
+            }
+        ],
+        "rejected_entities": [
+            {
+                "entity": {
+                    "name": "30% flow to Women farmer",
+                    "type": "Funding",
+                    "evidence": "Funding Pattern: 30% flow to Women farmer"
+                },
+                "reason": "Unsupported or empty evidence"
+            }
+        ]
+    },
+    {
+        "scheme_name": "Quality Paddy seed Distribution",
+        "scheme_id": "MTQwMQ==",
+        "source": "https://www.tn.gov.in/scheme_details.php?id=MTQwMQ==",
+        "raw_entity_count": 10,
+        "validated_entity_count": 10,
+        "rejected_entity_count": 0,
+        "recovered_entity_count": 0,
+        "entities": [
+            {
+                "name": "Quality Paddy seed Distribution",
+                "type": "Scheme",
+                "evidence": "Scheme Title/Name: Quality Paddy seed Distribution"
+            },
+            {
+                "name": "Agriculture - Farmers Welfare Department",
+                "type": "Department",
+                "evidence": "Concerned Department: Agriculture - Farmers Welfare Department"
+            },
+            {
+                "name": "State",
+                "type": "Sponsor",
+                "evidence": "Sponsered By: State"
+            },
+            {
+                "name": "Farmers",
+                "type": "Beneficiary",
+                "evidence": "Beneficiaries: Farmers"
+            },
+            {
+                "name": "Incentives",
+                "type": "Benefit",
+                "evidence": "Types of Benefits: Incentives"
+            },
+            {
+                "name": "5 per kg of certified paddy seeds",
+                "type": "Funding",
+                "evidence": "Funding Pattern: 5 per kg of certified paddy seeds"
+            },
+            {
+                "name": "Assistant Agricultural officer",
+                "type": "ApplicationAuthority",
+                "evidence": "How To avail: Village Level Assistant Agricultural officer"
+            },
+            {
+                "name": "Assistant Seed Officer",
+                "type": "ApplicationAuthority",
+                "evidence": "Block Level Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer and Assistant Director of Agriculture"
+            },
+            {
+                "name": "Joint Director of Agriculture",
+                "type": "ApplicationAuthority",
+                "evidence": "District Level Joint Director of Agriculture"
+            },
+            {
+                "name": "2011-08-22 00:00:00",
+                "type": "Eligibility",
+                "evidence": "Introduced On: 2011-08-22 00:00:00"
+            }
+        ],
+        "rejected_entities": []
+    },
+    {
+        "scheme_name": "Reservation for Micro , Small and Medium Enterprises in SIPCOT Industrial Estates",
+        "scheme_id": "MTY3",
+        "source": "https://www.tn.gov.in/scheme_details.php?id=MTY3",
+        "raw_entity_count": 8,
+        "validated_entity_count": 8,
+        "rejected_entity_count": 0,
+        "recovered_entity_count": 0,
+        "entities": [
+            {
+                "name": "Agriculture - Farmers Welfare Department",
+                "type": "Department",
+                "evidence": "Concerned Department: Agriculture - Farmers Welfare Department"
+            },
+            {
+                "name": "Reservation for Micro , Small and Medium Enterprises in SIPCOT Industrial Estates",
+                "type": "Scheme",
+                "evidence": "Scheme Title/Name: Reservation for Micro , Small and Medium Enterprises in SIPCOT Industrial Estates"
+            },
+            {
+                "name": "State",
+                "type": "Sponsor",
+                "evidence": "Sponsered By: State"
+            },
+            {
+                "name": "20% of the area",
+                "type": "Funding",
+                "evidence": "Quantum of incentives 20% of the area"
+            },
+            {
+                "name": "Manufacturers",
+                "type": "Beneficiary",
+                "evidence": "Beneficiaries: Manufacturers"
+            },
+            {
+                "name": "Incentives",
+                "type": "Benefit",
+                "evidence": "Types of Benefits: Incentives"
+            },
+            {
+                "name": "To apply to SIPCOT",
+                "type": "ApplicationAuthority",
+                "evidence": "How To avail: To apply to SIPCOT"
+            },
+            {
+                "name": "All new / expansion schemes of SIPCOT Industrial Estates",
+                "type": "Eligibility",
+                "evidence": "Description: All new / expansion schemes of SIPCOT Industrial Estates"
+            }
+        ],
+        "rejected_entities": []
+    },
+    {
+        "scheme_name": "Organizing Block Demonstration through Department and also through TNAU",
+        "scheme_id": "MTE0Mw==",
+        "source": "https://www.tn.gov.in/scheme_details.php?id=MTE0Mw==",
+        "raw_entity_count": 32,
+        "validated_entity_count": 13,
+        "rejected_entity_count": 20,
+        "recovered_entity_count": 1,
+        "entities": [
+            {
+                "name": "Agriculture - Farmers Welfare Department",
+                "type": "Department",
+                "evidence": "Concerned Department: Agriculture - Farmers Welfare Department"
+            },
+            {
+                "name": "Organizing Block Demonstration through Department and also through TNAU",
+                "type": "Scheme",
+                "evidence": "Scheme Title/Name: Organizing Block Demonstration through Department and also through TNAU"
+            },
+            {
+                "name": "State",
+                "type": "Sponsor",
+                "evidence": "Sponsered By: State"
+            },
+            {
+                "name": "Rs.4000/-per demonstration of 1 ha.",
+                "type": "Funding",
+                "evidence": "Funding Pattern: Rs.4000/-per demonstration of 1 ha."
+            },
+            {
+                "name": "Farmers",
+                "type": "Beneficiary",
+                "evidence": "Beneficiaries: Farmers"
+            },
+            {
+                "name": "Grants",
+                "type": "Benefit",
+                "evidence": "Types of Benefits: Grants"
+            },
+            {
+                "name": "Assistant Agricultural officer at the Village Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The application is to be submitted to: Assistant Agricultural officer at the Village Level"
+            },
+            {
+                "name": "All maize growing farmers",
+                "type": "Eligibility",
+                "evidence": "All maize growing farmers are eligible to avail of the subsidy under this scheme"
+            },
+            {
+                "name": "Coimbatore",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore"
+            },
+            {
+                "name": "Small/Marginal farmers",
+                "type": "PriorityGroup",
+                "evidence": "Preference will be given to Small/Marginal farmers"
+            },
+            {
+                "name": "SC/ST farmers",
+                "type": "PriorityGroup",
+                "evidence": "24% flow to SC/ST farmers will be ensured"
+            },
+            {
+                "name": "women farmers/ women groups",
+                "type": "PriorityGroup",
+                "evidence": "20% flow to women farmers/ women groups"
+            },
+            {
+                "name": "maize growing farmers",
+                "type": "Eligibility",
+                "evidence": "All maize growing farmers are eligible"
+            }
+        ],
+        "rejected_entities": [
+            {
+                "entity": {
+                    "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "The application is to be submitted to: Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "The Assistant Director of Agriculture at the Block Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "The application is to be submitted to: The Assistant Director of Agriculture at the Block Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "The Joint Director of Agriculture at the District Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "The application is to be submitted to: The Joint Director of Agriculture at the District Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "Dindigul",
+                    "type": "District",
+                    "evidence": "in the Districts of Dindigul"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "Erode",
+                    "type": "District",
+                    "evidence": "in the Districts of Erode"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "Dharmapuri",
+                    "type": "District",
+                    "evidence": "in the Districts of Dharmapuri"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "Krishnagiri",
+                    "type": "District",
+                    "evidence": "in the Districts of Krishnagiri"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "Namakkal",
+                    "type": "District",
+                    "evidence": "in the Districts of Namakkal"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "Perambalur",
+                    "type": "District",
+                    "evidence": "in the Districts of Perambalur"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "Virudhunagar",
+                    "type": "District",
+                    "evidence": "in the Districts of Virudhunagar"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "Theni",
+                    "type": "District",
+                    "evidence": "in the Districts of Theni"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "Villupuram",
+                    "type": "District",
+                    "evidence": "in the Districts of Villupuram"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "Vellore",
+                    "type": "District",
+                    "evidence": "in the Districts of Vellore"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "Salem",
+                    "type": "District",
+                    "evidence": "in the Districts of Salem"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "Pudukkottai",
+                    "type": "District",
+                    "evidence": "in the Districts of Pudukkottai"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "Madurai",
+                    "type": "District",
+                    "evidence": "in the Districts of Madurai"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "Sivagangai",
+                    "type": "District",
+                    "evidence": "in the Districts of Sivagangai"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "Trichy",
+                    "type": "District",
+                    "evidence": "in the Districts of Trichy"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "Tirunelveli",
+                    "type": "District",
+                    "evidence": "in the Districts of Tirunelveli"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "Thoothukudi",
+                    "type": "District",
+                    "evidence": "in the Districts of Thoothukudi"
+                },
+                "reason": "Unsupported or empty evidence"
+            }
+        ]
+    },
+    {
+        "scheme_name": "Generator subsidy",
+        "scheme_id": "MTU=",
+        "source": "https://www.tn.gov.in/scheme_details.php?id=MTU=",
+        "raw_entity_count": 7,
+        "validated_entity_count": 7,
+        "rejected_entity_count": 0,
+        "recovered_entity_count": 0,
+        "entities": [
+            {
+                "name": "Agriculture - Farmers Welfare Department",
+                "type": "Department",
+                "evidence": "Concerned Department: Agriculture - Farmers Welfare Department"
+            },
+            {
+                "name": "Generator subsidy",
+                "type": "Scheme",
+                "evidence": "Scheme Title/Name: Generator subsidy"
+            },
+            {
+                "name": "State",
+                "type": "Sponsor",
+                "evidence": "Sponsered By: State"
+            },
+            {
+                "name": "25% on the cost of the generator sets upto 125 KVA capacity",
+                "type": "Funding",
+                "evidence": "Funding Pattern: 25% on the cost of the generator sets upto 125 KVA capacity"
+            },
+            {
+                "name": "Manufacturers",
+                "type": "Beneficiary",
+                "evidence": "Beneficiaries: Manufacturers"
+            },
+            {
+                "name": "Subsidy",
+                "type": "Benefit",
+                "evidence": "Types of Benefits: Subsidy"
+            },
+            {
+                "name": "Anywhere in the State",
+                "type": "Eligibility",
+                "evidence": "Description: Anywhere in the State"
+            }
+        ],
+        "rejected_entities": []
+    },
+    {
+        "scheme_name": "Production of Certified Seeds",
+        "scheme_id": "MTQyMQ==",
+        "source": "https://www.tn.gov.in/scheme_details.php?id=MTQyMQ==",
+        "raw_entity_count": 14,
+        "validated_entity_count": 12,
+        "rejected_entity_count": 3,
+        "recovered_entity_count": 1,
+        "entities": [
+            {
+                "name": "Production of Certified Seeds",
+                "type": "Scheme",
+                "evidence": "Scheme Title/Name: Production of Certified Seeds"
+            },
+            {
+                "name": "Agriculture - Farmers Welfare Department",
+                "type": "Department",
+                "evidence": "Concerned Department: Agriculture - Farmers Welfare Department"
+            },
+            {
+                "name": "State",
+                "type": "Sponsor",
+                "evidence": "Sponsered By: State"
+            },
+            {
+                "name": "Farmers",
+                "type": "Beneficiary",
+                "evidence": "Beneficiaries: Farmers"
+            },
+            {
+                "name": "Subsidy",
+                "type": "Benefit",
+                "evidence": "Types of Benefits: Subsidy"
+            },
+            {
+                "name": "Rs.1000/- per quintal",
+                "type": "Funding",
+                "evidence": "A subsidy of Rs.1000/- per quintal"
+            },
+            {
+                "name": "Pulses",
+                "type": "Crop",
+                "evidence": "All farmers who raise seed farms with Pulses crop are eligible to avail the subsidy subject to availability of funds."
+            },
+            {
+                "name": "Assistant Agricultural officer at the Village Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Application is to be submitted to: Assistant Agricultural officer at the Village Level"
+            },
+            {
+                "name": "All farmers who raise seed farms with Pulses crop",
+                "type": "Eligibility",
+                "evidence": "All farmers who raise seed farms with Pulses crop are eligible to avail the subsidy subject to availability of funds."
+            },
+            {
+                "name": "SC/ST",
+                "type": "PriorityGroup",
+                "evidence": "SC/ST 24%"
+            },
+            {
+                "name": "Farm Women",
+                "type": "PriorityGroup",
+                "evidence": "Farm Women 20%"
+            },
+            {
+                "name": "farmers who raise seed farms with Pulses crop",
+                "type": "Eligibility",
+                "evidence": "All farmers who raise seed farms with Pulses crop are eligible"
+            }
+        ],
+        "rejected_entities": [
+            {
+                "entity": {
+                    "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "The Application is to be submitted to: Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "The Assistant Director of Agriculture at the Block Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "The Application is to be submitted to: The Assistant Director of Agriculture at the Block Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "The Joint Director of Agriculture at the District Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "The Application is to be submitted to: The Joint Director of Agriculture at the District Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            }
+        ]
+    },
+    {
+        "scheme_name": "Organizing Block demonstration on Polythene mulch Technology in Groundnut",
+        "scheme_id": "MTUwMg==",
+        "source": "https://www.tn.gov.in/scheme_details.php?id=MTUwMg==",
+        "raw_entity_count": 11,
+        "validated_entity_count": 8,
+        "rejected_entity_count": 3,
+        "recovered_entity_count": 0,
+        "entities": [
+            {
+                "name": "Organizing Block demonstration on Polythene mulch Technology in Groundnut",
+                "type": "Scheme",
+                "evidence": "Scheme Title/Name: Organizing Block demonstration on Polythene mulch Technology in Groundnut"
+            },
+            {
+                "name": "Agriculture - Farmers Welfare Department",
+                "type": "Department",
+                "evidence": "Concerned Department: Agriculture - Farmers Welfare Department"
+            },
+            {
+                "name": "State",
+                "type": "Sponsor",
+                "evidence": "Sponsered By: State"
+            },
+            {
+                "name": "Farmers",
+                "type": "Beneficiary",
+                "evidence": "Beneficiaries: Farmers"
+            },
+            {
+                "name": "Grants",
+                "type": "Benefit",
+                "evidence": "Types of Benefits: Grants"
+            },
+            {
+                "name": "Rs.4000/-",
+                "type": "Funding",
+                "evidence": "Funding Pattern: an assistance of Rs.4000/- towards the cost of inputs to organize the demonstration and Rs.4000/- to cover the land with Polythene sheet per ha will be provided."
+            },
+            {
+                "name": "Assistant Agricultural officer at the Village Level",
+                "type": "ApplicationAuthority",
+                "evidence": "Application is to be submitted to: Assistant Agricultural officer at the Village Level"
+            },
+            {
+                "name": "Farmers who produce and supply Foundation and Certified Class seeds to the Department",
+                "type": "Eligibility",
+                "evidence": "Those farmers who produce and supply Foundation and Certified Class seeds to the Department are elligible to avail of the benefit"
+            }
+        ],
+        "rejected_entities": [
+            {
+                "entity": {
+                    "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "Application is to be submitted to: Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "The Assistant Director of Agriculture at the Block Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "Application is to be submitted to: The Assistant Director of Agriculture at the Block Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "The Joint Director of Agriculture at the District Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "Application is to be submitted to: The Joint Director of Agriculture at the District Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            }
+        ]
+    },
+    {
+        "scheme_name": "Special capital subsidy for thrust sector enterprises",
+        "scheme_id": "MTQ=",
+        "source": "https://www.tn.gov.in/scheme_details.php?id=MTQ=",
+        "raw_entity_count": 21,
+        "validated_entity_count": 21,
+        "rejected_entity_count": 0,
+        "recovered_entity_count": 0,
+        "entities": [
+            {
+                "name": "Special capital subsidy for thrust sector enterprises",
+                "type": "Scheme",
+                "evidence": "Scheme Title/Name: Special capital subsidy for thrust sector enterprises"
+            },
+            {
+                "name": "Agriculture - Farmers Welfare Department",
+                "type": "Department",
+                "evidence": "Concerned Department: Agriculture - Farmers Welfare Department"
+            },
+            {
+                "name": "State",
+                "type": "Sponsor",
+                "evidence": "Sponsered By: State"
+            },
+            {
+                "name": "Manufacturers",
+                "type": "Beneficiary",
+                "evidence": "Beneficiaries: Manufacturers"
+            },
+            {
+                "name": "Subsidy",
+                "type": "Benefit",
+                "evidence": "Types of Benefits: Subsidy"
+            },
+            {
+                "name": "15% of Plant and Machinery value",
+                "type": "Funding",
+                "evidence": "Funding Pattern: 15% of Plant and Machinery value"
+            },
+            {
+                "name": "Electrical and Electronics Industry",
+                "type": "Crop",
+                "evidence": "For 13 identified thrust sectors viz:- 1.Electrical and Electronics Industry"
+            },
+            {
+                "name": "Leather and Leather goods",
+                "type": "Crop",
+                "evidence": "2. Leather and Leather goods."
+            },
+            {
+                "name": "Auto parts and components",
+                "type": "Crop",
+                "evidence": "3.Auto parts and components"
+            },
+            {
+                "name": "Drugs and Pharmaceuticals",
+                "type": "Crop",
+                "evidence": "4.Drugs and Pharmaceuticals"
+            },
+            {
+                "name": "Solar Energy Equipment",
+                "type": "Crop",
+                "evidence": "5. Solar Energy Equipment"
+            },
+            {
+                "name": "Gold and Diamond Jewellery for exports",
+                "type": "Crop",
+                "evidence": "6.Gold and Diamond Jewellery for exports"
+            },
+            {
+                "name": "Pollution Control Equipments",
+                "type": "Crop",
+                "evidence": "7. Pollution Control Equipments."
+            },
+            {
+                "name": "Sports Goods and Accessories",
+                "type": "Crop",
+                "evidence": "8. Sports Goods and Accessories."
+            },
+            {
+                "name": "Cost effective building material",
+                "type": "Crop",
+                "evidence": "9. Cost effective building material."
+            },
+            {
+                "name": "Readymade Garments",
+                "type": "Crop",
+                "evidence": "10. Readymade Garments."
+            },
+            {
+                "name": "Food Processing",
+                "type": "Crop",
+                "evidence": "11. Food Processing."
+            },
+            {
+                "name": "Plastic",
+                "type": "Crop",
+                "evidence": "12. Plastic."
+            },
+            {
+                "name": "Rubber",
+                "type": "Crop",
+                "evidence": "13. Rubber."
+            },
+            {
+                "name": "Any other industries to be notified by the Government from time to time",
+                "type": "Crop",
+                "evidence": "14. Any other industries to be notified by the Government from time to time."
+            },
+            {
+                "name": "Within one year from the Date of commencement of Production",
+                "type": "Eligibility",
+                "evidence": "How To avail: Within one year from the Date of commencement of Production"
+            }
+        ],
+        "rejected_entities": []
+    },
+    {
+        "scheme_name": "Distribution of Minikits at free of cost",
+        "scheme_id": "ODIy",
+        "source": "https://www.tn.gov.in/scheme_details.php?id=ODIy",
+        "raw_entity_count": 32,
+        "validated_entity_count": 28,
+        "rejected_entity_count": 4,
+        "recovered_entity_count": 0,
+        "entities": [
+            {
+                "name": "Distribution of Minikits at free of cost",
+                "type": "Scheme",
+                "evidence": "Scheme Title/Name: Distribution of Minikits at free of cost"
+            },
+            {
+                "name": "Agriculture - Farmers Welfare Department",
+                "type": "Department",
+                "evidence": "Concerned Department: Agriculture - Farmers Welfare Department"
+            },
+            {
+                "name": "State",
+                "type": "Sponsor",
+                "evidence": "Sponsered By: State"
+            },
+            {
+                "name": "Farmers",
+                "type": "Beneficiary",
+                "evidence": "Beneficiaries: Farmers"
+            },
+            {
+                "name": "Grants",
+                "type": "Benefit",
+                "evidence": "Types of Benefits: Grants"
+            },
+            {
+                "name": "100%",
+                "type": "Funding",
+                "evidence": "Funding Pattern: 100%"
+            },
+            {
+                "name": "Coimbatore",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Dindigul",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Erode",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Dharmapuri",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Krishnagiri",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Namakkal",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Perambalur",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Virudhunagar",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Theni",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Villupuram",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Vellore",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Salem",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Pudukkottai",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Madurai",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Sivagangai",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Trichy",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Tirunelveli",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Thoothukudi",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Assistant Agricultural officer at the Village Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The application is to be submitted to: Assistant Agricultural officer at the Village Level"
+            },
+            {
+                "name": "maize growing farmers",
+                "type": "Eligibility",
+                "evidence": "All maize growing farmers are eligible to avail of the subsidy under this scheme"
+            },
+            {
+                "name": "Small/Marginal farmers",
+                "type": "PriorityGroup",
+                "evidence": "Preference will be given to Small/Marginal farmers"
+            },
+            {
+                "name": "SC/ST farmers",
+                "type": "PriorityGroup",
+                "evidence": "24% flow to SC/ST farmers will be ensured"
+            }
+        ],
+        "rejected_entities": [
+            {
+                "entity": {
+                    "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "The application is to be submitted to: Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "The Assistant Director of Agriculture at the Block Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "The application is to be submitted to: The Assistant Director of Agriculture at the Block Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "The Joint Director of Agriculture at the District Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "The application is to be submitted to: The Joint Director of Agriculture at the District Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "women farmers/ women groups",
+                    "type": "PriorityGroup",
+                    "evidence": "20% flow to women farmers/ women groups will be ensured"
+                },
+                "reason": "Unsupported or empty evidence"
+            }
+        ]
+    },
+    {
+        "scheme_name": "Rebate on Stamp duty and registration charges for Privately Developed Industrial Estates",
+        "scheme_id": "Mg==",
+        "source": "https://www.tn.gov.in/scheme_details.php?id=Mg==",
+        "raw_entity_count": 8,
+        "validated_entity_count": 8,
+        "rejected_entity_count": 0,
+        "recovered_entity_count": 0,
+        "entities": [
+            {
+                "name": "Agriculture - Farmers Welfare Department",
+                "type": "Department",
+                "evidence": "Concerned Department: Agriculture - Farmers Welfare Department"
+            },
+            {
+                "name": "Rebate on Stamp duty and registration charges for Privately Developed Industrial Estates",
+                "type": "Scheme",
+                "evidence": "Scheme Title/Name: Rebate on Stamp duty and registration charges for Privately Developed Industrial Estates"
+            },
+            {
+                "name": "State",
+                "type": "Sponsor",
+                "evidence": "Sponsered By: State"
+            },
+            {
+                "name": "50% rebate on stamp duty and registration charges",
+                "type": "Funding",
+                "evidence": "Funding Pattern: 50% rebate on stamp duty and registration charges."
+            },
+            {
+                "name": "Manufacturers",
+                "type": "Beneficiary",
+                "evidence": "Beneficiaries: Manufacturers"
+            },
+            {
+                "name": "Incentives",
+                "type": "Benefit",
+                "evidence": "Types of Benefits: Incentives"
+            },
+            {
+                "name": "Outside a radius of 30 kms from Chennai City Centre",
+                "type": "Eligibility",
+                "evidence": "Description: Outside a radius of 30 kms from Chennai City Centre"
+            },
+            {
+                "name": "SIPCOT",
+                "type": "ApplicationAuthority",
+                "evidence": "How To avail: To apply to SIPCOT"
+            }
+        ],
+        "rejected_entities": []
+    },
+    {
+        "scheme_name": "Unemployed Youth Employment Generation Programme (UYEGP)",
+        "scheme_id": "MzM=",
+        "source": "https://www.tn.gov.in/scheme_details.php?id=MzM=",
+        "raw_entity_count": 7,
+        "validated_entity_count": 7,
+        "rejected_entity_count": 0,
+        "recovered_entity_count": 0,
+        "entities": [
+            {
+                "name": "Agriculture - Farmers Welfare Department",
+                "type": "Department",
+                "evidence": "Concerned Department: Agriculture - Farmers Welfare Department"
+            },
+            {
+                "name": "Unemployed Youth Employment Generation Programme (UYEGP)",
+                "type": "Scheme",
+                "evidence": "Scheme Title/Name: Unemployed Youth Employment Generation Programme (UYEGP)"
+            },
+            {
+                "name": "State",
+                "type": "Sponsor",
+                "evidence": "Sponsered By: State"
+            },
+            {
+                "name": "15% of Project Cost",
+                "type": "Funding",
+                "evidence": "Funding Pattern: 15% of Project Cost"
+            },
+            {
+                "name": "Manufacturers",
+                "type": "Beneficiary",
+                "evidence": "Beneficiaries: Manufacturers"
+            },
+            {
+                "name": "Subsidy",
+                "type": "Benefit",
+                "evidence": "Types of Benefits: Subsidy"
+            },
+            {
+                "name": "Anywhere in Tamil Nadu",
+                "type": "Eligibility",
+                "evidence": "Description: Anywhere in Tamil Nadu"
+            }
+        ],
+        "rejected_entities": []
+    },
+    {
+        "scheme_name": "Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton",
+        "scheme_id": "MTM5OQ==",
+        "source": "https://www.tn.gov.in/scheme_details.php?id=MTM5OQ==",
+        "raw_entity_count": 16,
+        "validated_entity_count": 17,
+        "rejected_entity_count": 0,
+        "recovered_entity_count": 1,
+        "entities": [
+            {
+                "name": "Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton",
+                "type": "Scheme",
+                "evidence": "Scheme Title/Name: Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton"
+            },
+            {
+                "name": "Agriculture - Farmers Welfare Department",
+                "type": "Department",
+                "evidence": "Concerned Department: Agriculture - Farmers Welfare Department"
+            },
+            {
+                "name": "State",
+                "type": "Sponsor",
+                "evidence": "Sponsered By: State"
+            },
+            {
+                "name": "Farmers",
+                "type": "Beneficiary",
+                "evidence": "Beneficiaries: Farmers"
+            },
+            {
+                "name": "Subsidy",
+                "type": "Benefit",
+                "evidence": "Types of Benefits: Subsidy"
+            },
+            {
+                "name": "Re.1 /- to Rs. 3 /- per Kg of seeds",
+                "type": "Funding",
+                "evidence": "Premium ranges from Re.1 /- to Rs. 3 /- per Kg of seeds"
+            },
+            {
+                "name": "Foundation class @ 7.5% to 30% over and above Local Market Rate",
+                "type": "Funding",
+                "evidence": "Premium for the production of Foundation class @ 7.5% to 30% over and above Local Market Rate"
+            },
+            {
+                "name": "Certified class @ 5% to 20% over and above Local Market Rate",
+                "type": "Funding",
+                "evidence": "Certified class @ 5% to 20% over and above Local Market Rate per Kg of seed based on the oil seed"
+            },
+            {
+                "name": "Assistant Agricultural officer at the Village Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The application is to be submitted to Assistant Agricultural officer at the Village Level"
+            },
+            {
+                "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+            },
+            {
+                "name": "The Assistant Director of Agriculture at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Assistant Director of Agriculture at the Block Level"
+            },
+            {
+                "name": "The Joint Director of Agriculture at the District Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Joint Director of Agriculture at the District Level"
+            },
+            {
+                "name": "All farmers who produce and supply the seeds to the Department of Agriculture on Contract basis",
+                "type": "Eligibility",
+                "evidence": "All farmers who produce and supply the seeds to the Department of Agriculture on Contract basis are eligible to enroll and register their seed farms under this programme."
+            },
+            {
+                "name": "SC/ST seed growers",
+                "type": "PriorityGroup",
+                "evidence": "Separate allocation will be provided to SC/ST seed growers."
+            },
+            {
+                "name": "farm women groups",
+                "type": "PriorityGroup",
+                "evidence": "Preference will be given to farm women groups, Farmers Interest Groups."
+            },
+            {
+                "name": "Farmers Interest Groups",
+                "type": "PriorityGroup",
+                "evidence": "Preference will be given to farm women groups, Farmers Interest Groups."
+            },
+            {
+                "name": "farmers who produce and supply the seeds to the Department of Agriculture on Contract basis",
+                "type": "Eligibility",
+                "evidence": "All farmers who produce and supply the seeds to the Department of Agriculture on Contract basis are eligible"
+            }
+        ],
+        "rejected_entities": []
+    },
+    {
+        "scheme_name": "Price Preference for Micro and Small Enterprises in Government purchases",
+        "scheme_id": "MjE=",
+        "source": "https://www.tn.gov.in/scheme_details.php?id=MjE=",
+        "raw_entity_count": 7,
+        "validated_entity_count": 7,
+        "rejected_entity_count": 0,
+        "recovered_entity_count": 0,
+        "entities": [
+            {
+                "name": "Agriculture - Farmers Welfare Department",
+                "type": "Department",
+                "evidence": "Concerned Department: Agriculture - Farmers Welfare Department"
+            },
+            {
+                "name": "Price Preference for Micro and Small Enterprises in Government purchases",
+                "type": "Scheme",
+                "evidence": "Scheme Title/Name: Price Preference for Micro and Small Enterprises in Government purchases"
+            },
+            {
+                "name": "State",
+                "type": "Sponsor",
+                "evidence": "Sponsered By: State"
+            },
+            {
+                "name": "Upto 15%",
+                "type": "Funding",
+                "evidence": "Funding Pattern: Upto 15% as provided in the Tamil Nadu Transparency in Tenders Act 1998."
+            },
+            {
+                "name": "Farmers",
+                "type": "Beneficiary",
+                "evidence": "Beneficiaries: Farmers"
+            },
+            {
+                "name": "Subsidy",
+                "type": "Benefit",
+                "evidence": "Types of Benefits: Subsidy"
+            },
+            {
+                "name": "Anywhere in the State",
+                "type": "Eligibility",
+                "evidence": "Description: Anywhere in the State"
+            }
+        ],
+        "rejected_entities": []
+    },
+    {
+        "scheme_name": "Farmers Training",
+        "scheme_id": "MTA0NA==",
+        "source": "https://www.tn.gov.in/scheme_details.php?id=MTA0NA==",
+        "raw_entity_count": 14,
+        "validated_entity_count": 7,
+        "rejected_entity_count": 7,
+        "recovered_entity_count": 0,
+        "entities": [
+            {
+                "name": "Farmers Training",
+                "type": "Scheme",
+                "evidence": "Scheme Title/Name: Farmers Training"
+            },
+            {
+                "name": "Agriculture - Farmers Welfare Department",
+                "type": "Department",
+                "evidence": "Concerned Department: Agriculture - Farmers Welfare Department"
+            },
+            {
+                "name": "State",
+                "type": "Sponsor",
+                "evidence": "Sponsered By: State"
+            },
+            {
+                "name": "Farmers",
+                "type": "Beneficiary",
+                "evidence": "Beneficiaries: Farmers"
+            },
+            {
+                "name": "Grants",
+                "type": "Benefit",
+                "evidence": "Types of Benefits: Grants"
+            },
+            {
+                "name": "Rs.5000/-",
+                "type": "Funding",
+                "evidence": "Funding Pattern: Rs.5000/-"
+            },
+            {
+                "name": "Assistant Agricultural officer at the Village Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The application is to be submitted to: Assistant Agricultural officer at the Village Level"
+            }
+        ],
+        "rejected_entities": [
+            {
+                "entity": {
+                    "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "The application is to be submitted to: Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "The Assistant Director of Agriculture at the Block Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "The application is to be submitted to: The Assistant Director of Agriculture at the Block Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "The Joint Director of Agriculture at the District Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "The application is to be submitted to: The Joint Director of Agriculture at the District Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "Income",
+                    "type": "Eligibility",
+                    "evidence": "Eligibility criteria: Income:"
+                },
+                "reason": "Standalone eligibility field label"
+            },
+            {
+                "entity": {
+                    "name": "Age From",
+                    "type": "Eligibility",
+                    "evidence": "Eligibility criteria: Age From:"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "Age To",
+                    "type": "Eligibility",
+                    "evidence": "Eligibility criteria: Age To:"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "Community",
+                    "type": "Eligibility",
+                    "evidence": "Eligibility criteria: Community:"
+                },
+                "reason": "Unsupported or empty evidence"
+            }
+        ]
+    },
+    {
+        "scheme_name": "Farm Production System and micro enterprises - Sponsored By State Govt",
+        "scheme_id": "MTE3",
+        "source": "https://www.tn.gov.in/scheme_details.php?id=MTE3",
+        "raw_entity_count": 10,
+        "validated_entity_count": 9,
+        "rejected_entity_count": 1,
+        "recovered_entity_count": 0,
+        "entities": [
+            {
+                "name": "Farm Production System and micro enterprises",
+                "type": "Scheme",
+                "evidence": "Scheme Title/Name: Farm Production System and micro enterprises"
+            },
+            {
+                "name": "Agriculture - Farmers Welfare Department",
+                "type": "Department",
+                "evidence": "Concerned Department: Agriculture - Farmers Welfare Department"
+            },
+            {
+                "name": "Farmers",
+                "type": "Beneficiary",
+                "evidence": "Beneficiaries: Farmers"
+            },
+            {
+                "name": "Subsidy",
+                "type": "Benefit",
+                "evidence": "Types of Benefits: Subsidy"
+            },
+            {
+                "name": "1560/-",
+                "type": "Funding",
+                "evidence": "Funding Pattern: Subsidy :1560/-"
+            },
+            {
+                "name": "Chairman / District Collector",
+                "type": "ApplicationAuthority",
+                "evidence": "1)Chairman / District Collector"
+            },
+            {
+                "name": "Project Officer /Joint Director of Agriculture",
+                "type": "ApplicationAuthority",
+                "evidence": "2)Project Officer /Joint Director of Agriculture"
+            },
+            {
+                "name": "Chief Executive Officer",
+                "type": "ApplicationAuthority",
+                "evidence": "1)Chief Executive Officer"
+            },
+            {
+                "name": "Chennai",
+                "type": "District",
+                "evidence": "Chennai-32 (at State level)"
+            }
+        ],
+        "rejected_entities": [
+            {
+                "entity": {
+                    "name": "State",
+                    "type": "Sponsor",
+                    "evidence": "Sponsored By: State"
+                },
+                "reason": "Unsupported or empty evidence"
+            }
+        ]
+    },
+    {
+        "scheme_name": "Waiver of Earnest Money Deposit for participation in Tenders",
+        "scheme_id": "MjQ=",
+        "source": "https://www.tn.gov.in/scheme_details.php?id=MjQ=",
+        "raw_entity_count": 6,
+        "validated_entity_count": 6,
+        "rejected_entity_count": 0,
+        "recovered_entity_count": 0,
+        "entities": [
+            {
+                "name": "Waiver of Earnest Money Deposit for participation in Tenders",
+                "type": "Scheme",
+                "evidence": "Scheme Title/Name: Waiver of Earnest Money Deposit for participation in Tenders"
+            },
+            {
+                "name": "Agriculture - Farmers Welfare Department",
+                "type": "Department",
+                "evidence": "Concerned Department: Agriculture - Farmers Welfare Department"
+            },
+            {
+                "name": "State",
+                "type": "Sponsor",
+                "evidence": "Sponsered By: State"
+            },
+            {
+                "name": "Farmers",
+                "type": "Beneficiary",
+                "evidence": "Beneficiaries: Farmers"
+            },
+            {
+                "name": "Subsidy",
+                "type": "Benefit",
+                "evidence": "Types of Benefits: Subsidy"
+            },
+            {
+                "name": "Anywhere in the State",
+                "type": "Eligibility",
+                "evidence": "Description: Anywhere in the State"
+            }
+        ],
+        "rejected_entities": []
+    },
+    {
+        "scheme_name": "Distribution of Certified Seeds of maize",
+        "scheme_id": "MTQyMw==",
+        "source": "https://www.tn.gov.in/scheme_details.php?id=MTQyMw==",
+        "raw_entity_count": 32,
+        "validated_entity_count": 30,
+        "rejected_entity_count": 3,
+        "recovered_entity_count": 1,
+        "entities": [
+            {
+                "name": "Distribution of Certified Seeds of maize",
+                "type": "Scheme",
+                "evidence": "Scheme Title/Name: Distribution of Certified Seeds of maize"
+            },
+            {
+                "name": "Agriculture - Farmers Welfare Department",
+                "type": "Department",
+                "evidence": "Concerned Department: Agriculture - Farmers Welfare Department"
+            },
+            {
+                "name": "State",
+                "type": "Sponsor",
+                "evidence": "Sponsered By: State"
+            },
+            {
+                "name": "Farmers",
+                "type": "Beneficiary",
+                "evidence": "Beneficiaries: Farmers"
+            },
+            {
+                "name": "Subsidy",
+                "type": "Benefit",
+                "evidence": "Types of Benefits: Subsidy"
+            },
+            {
+                "name": "50% of the cost of the seed subject to a maximum of Rs.1200/-per Quintal whichever is less",
+                "type": "Funding",
+                "evidence": "Funding Pattern: 50% of the cost of the seed subject to a maximum of Rs.1200/-per Quintal whichever is less"
+            },
+            {
+                "name": "Coimbatore",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Dindigul",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Erode",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Dharmapuri",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Krishnagiri",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Namakkal",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Perambalur",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Virudhunagar",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Theni",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Villupuram",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Vellore",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Salem",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Pudukkottai",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Madurai",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Sivagangai",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Trichy",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Tirunelveli",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Thoothukudi",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Assistant Agricultural officer at the Village Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The application is to be submitted to: Assistant Agricultural officer at the Village Level"
+            },
+            {
+                "name": "All maize growing farmers",
+                "type": "Eligibility",
+                "evidence": "All maize growing farmers are eligible to avail of the subsidy under this scheme"
+            },
+            {
+                "name": "Small/Marginal farmers",
+                "type": "PriorityGroup",
+                "evidence": "Preference will be given to Small/Marginal farmers"
+            },
+            {
+                "name": "SC/ST farmers",
+                "type": "PriorityGroup",
+                "evidence": "24% flow to SC/ST farmers will be ensured"
+            },
+            {
+                "name": "women farmers/ women groups",
+                "type": "PriorityGroup",
+                "evidence": "20% flow to women farmers/ women groups"
+            },
+            {
+                "name": "maize growing farmers",
+                "type": "Eligibility",
+                "evidence": "All maize growing farmers are eligible"
+            }
+        ],
+        "rejected_entities": [
+            {
+                "entity": {
+                    "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "The application is to be submitted to: Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "The Assistant Director of Agriculture at the Block Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "The application is to be submitted to: The Assistant Director of Agriculture at the Block Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "The Joint Director of Agriculture at the District Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "The application is to be submitted to: The Joint Director of Agriculture at the District Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            }
+        ]
+    },
+    {
+        "scheme_name": "Subsidy on the cost of Patent Registration in India or abroad",
+        "scheme_id": "MjU=",
+        "source": "https://www.tn.gov.in/scheme_details.php?id=MjU=",
+        "raw_entity_count": 7,
+        "validated_entity_count": 7,
+        "rejected_entity_count": 0,
+        "recovered_entity_count": 0,
+        "entities": [
+            {
+                "name": "Agriculture - Farmers Welfare Department",
+                "type": "Department",
+                "evidence": "Concerned Department: Agriculture - Farmers Welfare Department"
+            },
+            {
+                "name": "Subsidy on the cost of Patent Registration in India or abroad",
+                "type": "Scheme",
+                "evidence": "Scheme Title/Name: Subsidy on the cost of Patent Registration in India or abroad"
+            },
+            {
+                "name": "State",
+                "type": "Sponsor",
+                "evidence": "Sponsered By: State"
+            },
+            {
+                "name": "50% on the cost of filing Patent Registration application",
+                "type": "Funding",
+                "evidence": "Funding Pattern: 50% on the cost of filing Patent Registration application"
+            },
+            {
+                "name": "Manufacturers",
+                "type": "Beneficiary",
+                "evidence": "Beneficiaries: Manufacturers"
+            },
+            {
+                "name": "Subsidy",
+                "type": "Benefit",
+                "evidence": "Types of Benefits: Subsidy"
+            },
+            {
+                "name": "Anywhere in the State",
+                "type": "Eligibility",
+                "evidence": "Description: Anywhere in the State"
+            }
+        ],
+        "rejected_entities": []
+    },
+    {
+        "scheme_name": "Reservation for Micro Enterprises in TANSIDCO Industrial Estates",
+        "scheme_id": "MTY2",
+        "source": "https://www.tn.gov.in/scheme_details.php?id=MTY2",
+        "raw_entity_count": 8,
+        "validated_entity_count": 8,
+        "rejected_entity_count": 0,
+        "recovered_entity_count": 0,
+        "entities": [
+            {
+                "name": "Agriculture - Farmers Welfare Department",
+                "type": "Department",
+                "evidence": "Concerned Department: Agriculture - Farmers Welfare Department"
+            },
+            {
+                "name": "Reservation for Micro Enterprises in TANSIDCO Industrial Estates",
+                "type": "Scheme",
+                "evidence": "Scheme Title/Name: Reservation for Micro Enterprises in TANSIDCO Industrial Estates"
+            },
+            {
+                "name": "State",
+                "type": "Sponsor",
+                "evidence": "Sponsered By: State"
+            },
+            {
+                "name": "30% of the area",
+                "type": "Funding",
+                "evidence": "Quantum of incentives-30% of the area"
+            },
+            {
+                "name": "Manufacturers",
+                "type": "Beneficiary",
+                "evidence": "Beneficiaries: Manufacturers"
+            },
+            {
+                "name": "Incentives",
+                "type": "Benefit",
+                "evidence": "Types of Benefits: Incentives"
+            },
+            {
+                "name": "To apply to SIDCO",
+                "type": "ApplicationAuthority",
+                "evidence": "How To avail: To apply to SIDCO"
+            },
+            {
+                "name": "All TANSIDCO Industrial Estates",
+                "type": "District",
+                "evidence": "Description: All TANSIDCO Industrial Estates"
+            }
+        ],
+        "rejected_entities": []
+    },
+    {
+        "scheme_name": "Reimbursement of hall rent for conducting exhibition by MSME Association",
+        "scheme_id": "MjY=",
+        "source": "https://www.tn.gov.in/scheme_details.php?id=MjY=",
+        "raw_entity_count": 7,
+        "validated_entity_count": 7,
+        "rejected_entity_count": 0,
+        "recovered_entity_count": 0,
+        "entities": [
+            {
+                "name": "Agriculture - Farmers Welfare Department",
+                "type": "Department",
+                "evidence": "Concerned Department: Agriculture - Farmers Welfare Department"
+            },
+            {
+                "name": "Reimbursement of hall rent for conducting exhibition by MSME Association",
+                "type": "Scheme",
+                "evidence": "Scheme Title/Name: Reimbursement of hall rent for conducting exhibition by MSME Association"
+            },
+            {
+                "name": "State",
+                "type": "Sponsor",
+                "evidence": "Sponsered By: State"
+            },
+            {
+                "name": "50% on hall rent",
+                "type": "Funding",
+                "evidence": "Funding Pattern: 50% on hall rent"
+            },
+            {
+                "name": "Manufacturers",
+                "type": "Beneficiary",
+                "evidence": "Beneficiaries: Manufacturers"
+            },
+            {
+                "name": "Subsidy",
+                "type": "Benefit",
+                "evidence": "Types of Benefits: Subsidy"
+            },
+            {
+                "name": "Anywhere in the State",
+                "type": "Eligibility",
+                "evidence": "Description: Anywhere in the State"
+            }
+        ],
+        "rejected_entities": []
+    },
+    {
+        "scheme_name": "Term loan obtained under NEF scheme of TIIC (Renamed as Micro/Small Enterprises Funding Scheme)",
+        "scheme_id": "MTc=",
+        "source": "https://www.tn.gov.in/scheme_details.php?id=MTc=",
+        "raw_entity_count": 7,
+        "validated_entity_count": 7,
+        "rejected_entity_count": 0,
+        "recovered_entity_count": 0,
+        "entities": [
+            {
+                "name": "Agriculture - Farmers Welfare Department",
+                "type": "Department",
+                "evidence": "Concerned Department: Agriculture - Farmers Welfare Department"
+            },
+            {
+                "name": "Term loan obtained under NEF scheme of TIIC (Renamed as Micro/Small Enterprises Funding Scheme)",
+                "type": "Scheme",
+                "evidence": "Scheme Title/Name: Term loan obtained under NEF scheme of TIIC (Renamed as Micro/Small Enterprises Funding Scheme)"
+            },
+            {
+                "name": "State",
+                "type": "Sponsor",
+                "evidence": "Sponsered By: State"
+            },
+            {
+                "name": "3% of the interest on term loan",
+                "type": "Funding",
+                "evidence": "Funding Pattern: 3% of the interest on term loan."
+            },
+            {
+                "name": "Manufacturers",
+                "type": "Beneficiary",
+                "evidence": "Beneficiaries: Manufacturers"
+            },
+            {
+                "name": "Incentives",
+                "type": "Benefit",
+                "evidence": "Types of Benefits: Incentives"
+            },
+            {
+                "name": "Anywhere in the State",
+                "type": "Eligibility",
+                "evidence": "Description: Anywhere in the State"
+            }
+        ],
+        "rejected_entities": []
+    },
+    {
+        "scheme_name": "Low Tension power tariff subsidy",
+        "scheme_id": "MTM=",
+        "source": "https://www.tn.gov.in/scheme_details.php?id=MTM=",
+        "raw_entity_count": 9,
+        "validated_entity_count": 7,
+        "rejected_entity_count": 2,
+        "recovered_entity_count": 0,
+        "entities": [
+            {
+                "name": "Low Tension power tariff subsidy",
+                "type": "Scheme",
+                "evidence": "Scheme Title/Name: Low Tension power tariff subsidy"
+            },
+            {
+                "name": "Agriculture - Farmers Welfare Department",
+                "type": "Department",
+                "evidence": "Concerned Department: Agriculture - Farmers Welfare Department"
+            },
+            {
+                "name": "State",
+                "type": "Sponsor",
+                "evidence": "Sponsered By: State"
+            },
+            {
+                "name": "Manufacturers",
+                "type": "Beneficiary",
+                "evidence": "Beneficiaries: Manufacturers"
+            },
+            {
+                "name": "Subsidy",
+                "type": "Benefit",
+                "evidence": "Types of Benefits: Subsidy"
+            },
+            {
+                "name": "251 industrially backward blocks",
+                "type": "Eligibility",
+                "evidence": "Description: 251 industrially backward blocks as listed in Annexure I and Industrial Estates promoted by the Government and Agencies like SIPCOT, TANSIDCO (excluding industrial estates located within the radius of 50 kms from Chennai City Centre)"
+            },
+            {
+                "name": "385 blocks",
+                "type": "Eligibility",
+                "evidence": "All 385 blocks in the State for Agro based enterprises"
+            }
+        ],
+        "rejected_entities": [
+            {
+                "entity": {
+                    "name": "20%",
+                    "type": "Funding",
+                    "evidence": "Funding Pattern: 20% on power consumption charges for 36 months from Date of Commence ment of Production or date of power connection whichever is later."
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "TNEB",
+                    "type": "ApplicationAuthority",
+                    "evidence": "Subsequent claims should be submitted once in six months i.e. the bills raised by TNEB from January to June should be preferred before August 31st of the year and from July to December before 28th of February of the succeeding year."
+                },
+                "reason": "Unsupported or empty evidence"
+            }
+        ]
+    },
+    {
+        "scheme_name": "Subsidy on the cost of Trade Mark Registration in India or abroad",
+        "scheme_id": "Mjc=",
+        "source": "https://www.tn.gov.in/scheme_details.php?id=Mjc=",
+        "raw_entity_count": 7,
+        "validated_entity_count": 7,
+        "rejected_entity_count": 0,
+        "recovered_entity_count": 0,
+        "entities": [
+            {
+                "name": "Agriculture - Farmers Welfare Department",
+                "type": "Department",
+                "evidence": "Concerned Department: Agriculture - Farmers Welfare Department"
+            },
+            {
+                "name": "Subsidy on the cost of Trade Mark Registration in India or abroad",
+                "type": "Scheme",
+                "evidence": "Scheme Title/Name: Subsidy on the cost of Trade Mark Registration in India or abroad"
+            },
+            {
+                "name": "State",
+                "type": "Sponsor",
+                "evidence": "Sponsered By: State"
+            },
+            {
+                "name": "50% on the cost of filing Trade Mark Registration application",
+                "type": "Funding",
+                "evidence": "Funding Pattern: 50% on the cost of filing Trade Mark Registration application"
+            },
+            {
+                "name": "Manufacturers",
+                "type": "Beneficiary",
+                "evidence": "Beneficiaries: Manufacturers"
+            },
+            {
+                "name": "Subsidy",
+                "type": "Benefit",
+                "evidence": "Types of Benefits: Subsidy"
+            },
+            {
+                "name": "Anywhere in the State",
+                "type": "Eligibility",
+                "evidence": "Description: Anywhere in the State"
+            }
+        ],
+        "rejected_entities": []
+    },
+    {
+        "scheme_name": "Farmers Interest Group (FIG)",
+        "scheme_id": "MTA5Mw==",
+        "source": "https://www.tn.gov.in/scheme_details.php?id=MTA5Mw==",
+        "raw_entity_count": 15,
+        "validated_entity_count": 12,
+        "rejected_entity_count": 3,
+        "recovered_entity_count": 0,
+        "entities": [
+            {
+                "name": "Farmers Interest Group (FIG)",
+                "type": "Scheme",
+                "evidence": "Scheme Title/Name: Farmers Interest Group (FIG)"
+            },
+            {
+                "name": "Agriculture - Farmers Welfare Department",
+                "type": "Department",
+                "evidence": "Concerned Department: Agriculture - Farmers Welfare Department"
+            },
+            {
+                "name": "State",
+                "type": "Sponsor",
+                "evidence": "Sponsered By: State"
+            },
+            {
+                "name": "Farmers",
+                "type": "Beneficiary",
+                "evidence": "Beneficiaries: Farmers"
+            },
+            {
+                "name": "Grants",
+                "type": "Benefit",
+                "evidence": "Types of Benefits: Grants"
+            },
+            {
+                "name": "Rs. 400 /- to Rs. 20,000/-",
+                "type": "Funding",
+                "evidence": "Funding Pattern: Rs. 400 /- to Rs. 20,000/-"
+            },
+            {
+                "name": "Assistant Agricultural officer at the Village Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The application is to be submitted to: Assistant Agricultural officer at the Village Level"
+            },
+            {
+                "name": "15 farmers per group",
+                "type": "Eligibility",
+                "evidence": "15 farmers per group) for Agricultural crops."
+            },
+            {
+                "name": "Rs.5000 per group",
+                "type": "Benefit",
+                "evidence": "An assistance of Rs.5000 per group towards purchase of office equipments, purchase of technical bulletins and setting up of Library"
+            },
+            {
+                "name": "Rs.4000/- per group",
+                "type": "Benefit",
+                "evidence": "Training and acquisition of skills by farmer Members @ Rs.4000/- per group"
+            },
+            {
+                "name": "Rs.400/- per group",
+                "type": "Benefit",
+                "evidence": "issue of ID cards @ Rs.400/- per group"
+            },
+            {
+                "name": "Rs.20,000/- per meeting",
+                "type": "Benefit",
+                "evidence": "for district level meeting @Rs.20,000/- per meeting"
+            }
+        ],
+        "rejected_entities": [
+            {
+                "entity": {
+                    "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "The application is to be submitted to: Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "The Assistant Director of Agriculture at the Block Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "The application is to be submitted to: The Assistant Director of Agriculture at the Block Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "The Joint Director of Agriculture at the District Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "The application is to be submitted to: The Joint Director of Agriculture at the District Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            }
+        ]
+    },
+    {
+        "scheme_name": "Pipes carrying water from source to field",
+        "scheme_id": "MTU2OQ==",
+        "source": "https://www.tn.gov.in/scheme_details.php?id=MTU2OQ==",
+        "raw_entity_count": 13,
+        "validated_entity_count": 10,
+        "rejected_entity_count": 4,
+        "recovered_entity_count": 1,
+        "entities": [
+            {
+                "name": "Agriculture - Farmers Welfare Department",
+                "type": "Department",
+                "evidence": "Concerned Department: Agriculture - Farmers Welfare Department"
+            },
+            {
+                "name": "Pipes carrying water from source to field",
+                "type": "Scheme",
+                "evidence": "Scheme Title/Name: Pipes carrying water from source to field"
+            },
+            {
+                "name": "State",
+                "type": "Sponsor",
+                "evidence": "Sponsered By: State"
+            },
+            {
+                "name": "subsidy on 50% cost or Rs.15000 for water carrying pipes upto 800m and all types of pipes(PVC HDPE etc.,) and all size as per the requirement of the farmer.",
+                "type": "Funding",
+                "evidence": "Funding Pattern: subsidy on 50% cost or Rs.15000 for water carrying pipes upto 800m and all types of pipes(PVC HDPE etc.,) and all size as per the requirement of the farmer."
+            },
+            {
+                "name": "Farmers",
+                "type": "Beneficiary",
+                "evidence": "Beneficiaries: Farmers"
+            },
+            {
+                "name": "Subsidy",
+                "type": "Benefit",
+                "evidence": "Types of Benefits: Subsidy"
+            },
+            {
+                "name": "All farmers are eligible limited to target",
+                "type": "Eligibility",
+                "evidence": "All farmers are eligible limited to target"
+            },
+            {
+                "name": "Assistant Agricultural officer at the Village Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The application is to be submitted to: Assistant Agricultural officer at the Village Level"
+            },
+            {
+                "name": "24% flow to SC/ST farmers",
+                "type": "PriorityGroup",
+                "evidence": "24% flow to SC/ST farmers will be ensured"
+            },
+            {
+                "name": "farmers",
+                "type": "Eligibility",
+                "evidence": "All farmers are eligible"
+            }
+        ],
+        "rejected_entities": [
+            {
+                "entity": {
+                    "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "The application is to be submitted to: Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "The Assistant Director of Agriculture at the Block Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "The application is to be submitted to: The Assistant Director of Agriculture at the Block Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "The Joint Director of Agriculture at the District Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "The application is to be submitted to: The Joint Director of Agriculture at the District Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "20% flow to women farmers/ women groups",
+                    "type": "PriorityGroup",
+                    "evidence": "20% flow to women farmers/ women groups will be ensured"
+                },
+                "reason": "Unsupported or empty evidence"
+            }
+        ]
+    },
+    {
+        "scheme_name": "Term loan obtained for Technology upgradation / modernisation schemes",
+        "scheme_id": "MTY=",
+        "source": "https://www.tn.gov.in/scheme_details.php?id=MTY=",
+        "raw_entity_count": 7,
+        "validated_entity_count": 7,
+        "rejected_entity_count": 0,
+        "recovered_entity_count": 0,
+        "entities": [
+            {
+                "name": "Agriculture - Farmers Welfare Department",
+                "type": "Department",
+                "evidence": "Concerned Department: Agriculture - Farmers Welfare Department"
+            },
+            {
+                "name": "Term loan obtained for Technology upgradation / modernisation schemes",
+                "type": "Scheme",
+                "evidence": "Scheme Title/Name: Term loan obtained for Technology upgradation / modernisation schemes"
+            },
+            {
+                "name": "State",
+                "type": "Sponsor",
+                "evidence": "Sponsered By: State"
+            },
+            {
+                "name": "3% of the interest on term loan",
+                "type": "Funding",
+                "evidence": "Funding Pattern: 3% of the interest on term loan."
+            },
+            {
+                "name": "Manufacturers",
+                "type": "Beneficiary",
+                "evidence": "Beneficiaries: Manufacturers"
+            },
+            {
+                "name": "Incentives",
+                "type": "Benefit",
+                "evidence": "Types of Benefits: Incentives"
+            },
+            {
+                "name": "Anywhere in the State",
+                "type": "Eligibility",
+                "evidence": "Description: Anywhere in the State"
+            }
+        ],
+        "rejected_entities": []
+    },
+    {
+        "scheme_name": "Livelihood activities for asset less persons - Sponsored By State Govt",
+        "scheme_id": "MTE4",
+        "source": "https://www.tn.gov.in/scheme_details.php?id=MTE4",
+        "raw_entity_count": 11,
+        "validated_entity_count": 10,
+        "rejected_entity_count": 1,
+        "recovered_entity_count": 0,
+        "entities": [
+            {
+                "name": "Livelihood activities for asset less persons",
+                "type": "Scheme",
+                "evidence": "Scheme Title/Name: Livelihood activities for asset less persons"
+            },
+            {
+                "name": "Agriculture - Farmers Welfare Department",
+                "type": "Department",
+                "evidence": "Concerned Department: Agriculture - Farmers Welfare Department"
+            },
+            {
+                "name": "Farmers",
+                "type": "Beneficiary",
+                "evidence": "Beneficiaries: Farmers"
+            },
+            {
+                "name": "Subsidy",
+                "type": "Benefit",
+                "evidence": "Types of Benefits: Subsidy"
+            },
+            {
+                "name": "1200/-",
+                "type": "Funding",
+                "evidence": "Funding Pattern: Subsidy :1200/-"
+            },
+            {
+                "name": "Chairman / District Collector",
+                "type": "ApplicationAuthority",
+                "evidence": "1)Chairman / District Collector"
+            },
+            {
+                "name": "Project Officer /Joint Director of Agriculture",
+                "type": "ApplicationAuthority",
+                "evidence": "2)Project Officer /Joint Director of Agriculture"
+            },
+            {
+                "name": "DWDA, (PIA) at District level",
+                "type": "ApplicationAuthority",
+                "evidence": "DWDA, (PIA) at District level."
+            },
+            {
+                "name": "Chief Executive Officer",
+                "type": "ApplicationAuthority",
+                "evidence": "1)Chief Executive Officer"
+            },
+            {
+                "name": "State Level Nodal Agency",
+                "type": "ApplicationAuthority",
+                "evidence": "State Level Nodal Agency, Chennai-32 (at State level)"
+            }
+        ],
+        "rejected_entities": [
+            {
+                "entity": {
+                    "name": "State",
+                    "type": "Sponsor",
+                    "evidence": "Sponsored By: State"
+                },
+                "reason": "Unsupported or empty evidence"
+            }
+        ]
+    },
+    {
+        "scheme_name": "Skill Development Training Schemes and Skill Upgradation Training Schemes",
+        "scheme_id": "MzE=",
+        "source": "https://www.tn.gov.in/scheme_details.php?id=MzE=",
+        "raw_entity_count": 9,
+        "validated_entity_count": 9,
+        "rejected_entity_count": 0,
+        "recovered_entity_count": 0,
+        "entities": [
+            {
+                "name": "Agriculture - Farmers Welfare Department",
+                "type": "Department",
+                "evidence": "Concerned Department: Agriculture - Farmers Welfare Department"
+            },
+            {
+                "name": "Skill Development Training Schemes and Skill Upgradation Training Schemes",
+                "type": "Scheme",
+                "evidence": "Scheme Title/Name: Skill Development Training Schemes and Skill Upgradation Training Schemes"
+            },
+            {
+                "name": "State",
+                "type": "Sponsor",
+                "evidence": "Sponsered By: State"
+            },
+            {
+                "name": "50%",
+                "type": "Funding",
+                "evidence": "Funding Pattern: Reimburseme nt upto 50% of the tuition fees"
+            },
+            {
+                "name": "Manufacturers",
+                "type": "Beneficiary",
+                "evidence": "Beneficiaries: Manufacturers"
+            },
+            {
+                "name": "Incentives",
+                "type": "Benefit",
+                "evidence": "Types of Benefits: Incentives"
+            },
+            {
+                "name": "educated unemployed youth",
+                "type": "Eligibility",
+                "evidence": "Skill Development training Schemes for the benefit of educated unemployed youth"
+            },
+            {
+                "name": "existing employees of Micro, Small and Medium Manufacturing Enterprises",
+                "type": "Eligibility",
+                "evidence": "Skill Upgradation training Schemes for upgrading skills of existing employees of Micro, Small and Medium Manufacturing Enterprises."
+            },
+            {
+                "name": "Anywhere in the State",
+                "type": "Eligibility",
+                "evidence": "Anywhere in the State"
+            }
+        ],
+        "rejected_entities": []
+    },
+    {
+        "scheme_name": "Micro Nutrient spray",
+        "scheme_id": "MTI1NA==",
+        "source": "https://www.tn.gov.in/scheme_details.php?id=MTI1NA==",
+        "raw_entity_count": 13,
+        "validated_entity_count": 14,
+        "rejected_entity_count": 0,
+        "recovered_entity_count": 1,
+        "entities": [
+            {
+                "name": "Agriculture - Farmers Welfare Department",
+                "type": "Department",
+                "evidence": "Concerned Department: Agriculture - Farmers Welfare Department"
+            },
+            {
+                "name": "Micro Nutrient spray",
+                "type": "Scheme",
+                "evidence": "Scheme Title/Name: Micro Nutrient spray"
+            },
+            {
+                "name": "State",
+                "type": "Sponsor",
+                "evidence": "Sponsered By: State"
+            },
+            {
+                "name": "50% or Rs.70/- per ha whichever is less",
+                "type": "Funding",
+                "evidence": "A subsidy of 50% or Rs.70/- per ha whichever is less."
+            },
+            {
+                "name": "Farmers",
+                "type": "Beneficiary",
+                "evidence": "Beneficiaries: Farmers"
+            },
+            {
+                "name": "Subsidy",
+                "type": "Benefit",
+                "evidence": "Types of Benefits: Subsidy"
+            },
+            {
+                "name": "All farmers are eligible limited to target",
+                "type": "Eligibility",
+                "evidence": "Description: All farmers are eligible limited to target"
+            },
+            {
+                "name": "SC/ST farmers",
+                "type": "PriorityGroup",
+                "evidence": "24% flow to SC/ST farmers will be ensured"
+            },
+            {
+                "name": "women farmers/ women groups",
+                "type": "PriorityGroup",
+                "evidence": "20% flow to women farmers/ women groups"
+            },
+            {
+                "name": "Assistant Agricultural officer at the Village Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Application is to be submitted to: Assistant Agricultural officer at the Village Level"
+            },
+            {
+                "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+            },
+            {
+                "name": "The Assistant Director of Agriculture at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Assistant Director of Agriculture at the Block Level"
+            },
+            {
+                "name": "The Joint Director of Agriculture at the District Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Joint Director of Agriculture at the District Level"
+            },
+            {
+                "name": "farmers",
+                "type": "Eligibility",
+                "evidence": "All farmers are eligible"
+            }
+        ],
+        "rejected_entities": []
+    },
+    {
+        "scheme_name": "Term loan obtained under Credit Guarantee Fund Trust Scheme",
+        "scheme_id": "MTk=",
+        "source": "https://www.tn.gov.in/scheme_details.php?id=MTk=",
+        "raw_entity_count": 7,
+        "validated_entity_count": 7,
+        "rejected_entity_count": 0,
+        "recovered_entity_count": 0,
+        "entities": [
+            {
+                "name": "Agriculture - Farmers Welfare Department",
+                "type": "Department",
+                "evidence": "Concerned Department: Agriculture - Farmers Welfare Department"
+            },
+            {
+                "name": "Term loan obtained under Credit Guarantee Fund Trust Scheme",
+                "type": "Scheme",
+                "evidence": "Scheme Title/Name: Term loan obtained under Credit Guarantee Fund Trust Scheme"
+            },
+            {
+                "name": "State",
+                "type": "Sponsor",
+                "evidence": "Sponsered By: State"
+            },
+            {
+                "name": "3% of the interest on term loan",
+                "type": "Funding",
+                "evidence": "Funding Pattern: 3% of the interest on term loan."
+            },
+            {
+                "name": "Manufacturers",
+                "type": "Beneficiary",
+                "evidence": "Beneficiaries: Manufacturers"
+            },
+            {
+                "name": "Incentives",
+                "type": "Benefit",
+                "evidence": "Types of Benefits: Incentives"
+            },
+            {
+                "name": "Anywhere in the State",
+                "type": "Eligibility",
+                "evidence": "Description: Anywhere in the State"
+            }
+        ],
+        "rejected_entities": []
+    },
+    {
+        "scheme_name": "Visit of Contract Farming farmers to the Research Stations in Karnataka",
+        "scheme_id": "ODk5",
+        "source": "https://www.tn.gov.in/scheme_details.php?id=ODk5",
+        "raw_entity_count": 13,
+        "validated_entity_count": 14,
+        "rejected_entity_count": 0,
+        "recovered_entity_count": 1,
+        "entities": [
+            {
+                "name": "Agriculture - Farmers Welfare Department",
+                "type": "Department",
+                "evidence": "Concerned Department: Agriculture - Farmers Welfare Department"
+            },
+            {
+                "name": "Visit of Contract Farming farmers to the Research Stations in Karnataka",
+                "type": "Scheme",
+                "evidence": "Scheme Title/Name: Visit of Contract Farming farmers to the Research Stations in Karnataka"
+            },
+            {
+                "name": "State",
+                "type": "Sponsor",
+                "evidence": "Sponsered By: State"
+            },
+            {
+                "name": "Rs.1,12,500 per batch of 50 farmers for 3 days",
+                "type": "Funding",
+                "evidence": "Funding Pattern: Rs.1,12,500 per batch of 50 farmers for 3 days."
+            },
+            {
+                "name": "Farmers",
+                "type": "Beneficiary",
+                "evidence": "Beneficiaries: Farmers"
+            },
+            {
+                "name": "Grants",
+                "type": "Benefit",
+                "evidence": "Types of Benefits: Grants"
+            },
+            {
+                "name": "All farmers are eligible limited to target",
+                "type": "Eligibility",
+                "evidence": "Description: All farmers are eligible limited to target"
+            },
+            {
+                "name": "24% flow to SC/ST farmers will be ensured",
+                "type": "PriorityGroup",
+                "evidence": "24% flow to SC/ST farmers will be ensured"
+            },
+            {
+                "name": "20% flow to women farmers/ women groups",
+                "type": "PriorityGroup",
+                "evidence": "20% flow to women farmers/ women groups"
+            },
+            {
+                "name": "Assistant Agricultural officer at the Village Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The application is to be submitted to: Assistant Agricultural officer at the Village Level"
+            },
+            {
+                "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+            },
+            {
+                "name": "The Assistant Director of Agriculture at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Assistant Director of Agriculture at the Block Level"
+            },
+            {
+                "name": "The Joint Director of Agriculture at the District Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Joint Director of Agriculture at the District Level"
+            },
+            {
+                "name": "farmers",
+                "type": "Eligibility",
+                "evidence": "All farmers are eligible"
+            }
+        ],
+        "rejected_entities": []
+    },
+    {
+        "scheme_name": "Term loan obtained for ISO Certification/R&D under NSICTANSIDCO Consortium",
+        "scheme_id": "MTg=",
+        "source": "https://www.tn.gov.in/scheme_details.php?id=MTg=",
+        "raw_entity_count": 7,
+        "validated_entity_count": 7,
+        "rejected_entity_count": 0,
+        "recovered_entity_count": 0,
+        "entities": [
+            {
+                "name": "Agriculture - Farmers Welfare Department",
+                "type": "Department",
+                "evidence": "Concerned Department: Agriculture - Farmers Welfare Department"
+            },
+            {
+                "name": "Term loan obtained for ISO Certification/R&D under NSICTANSIDCO Consortium",
+                "type": "Scheme",
+                "evidence": "Scheme Title/Name: Term loan obtained for ISO Certification/R&D under NSICTANSIDCO Consortium"
+            },
+            {
+                "name": "State",
+                "type": "Sponsor",
+                "evidence": "Sponsered By: State"
+            },
+            {
+                "name": "3% of the interest on term loan",
+                "type": "Funding",
+                "evidence": "Funding Pattern: 3% of the interest on term loan."
+            },
+            {
+                "name": "Manufacturers",
+                "type": "Beneficiary",
+                "evidence": "Beneficiaries: Manufacturers"
+            },
+            {
+                "name": "Subsidy",
+                "type": "Benefit",
+                "evidence": "Types of Benefits: Subsidy"
+            },
+            {
+                "name": "Anywhere in the State",
+                "type": "Eligibility",
+                "evidence": "Description: Anywhere in the State"
+            }
+        ],
+        "rejected_entities": []
+    },
+    {
+        "scheme_name": "Integrated Pest Management Demonstration cum Training",
+        "scheme_id": "MTQ2MQ==",
+        "source": "https://www.tn.gov.in/scheme_details.php?id=MTQ2MQ==",
+        "raw_entity_count": 10,
+        "validated_entity_count": 7,
+        "rejected_entity_count": 3,
+        "recovered_entity_count": 0,
+        "entities": [
+            {
+                "name": "Integrated Pest Management Demonstration cum Training",
+                "type": "Scheme",
+                "evidence": "Scheme Title/Name: Integrated Pest Management Demonstration cum Training"
+            },
+            {
+                "name": "Agriculture - Farmers Welfare Department",
+                "type": "Department",
+                "evidence": "Concerned Department: Agriculture - Farmers Welfare Department"
+            },
+            {
+                "name": "State",
+                "type": "Sponsor",
+                "evidence": "Sponsered By: State"
+            },
+            {
+                "name": "Rs.17000/- for 30 Farmers",
+                "type": "Funding",
+                "evidence": "Funding Pattern: Rs.17000/- for 30 Farmers"
+            },
+            {
+                "name": "Farmers",
+                "type": "Beneficiary",
+                "evidence": "Beneficiaries: Farmers"
+            },
+            {
+                "name": "Grants",
+                "type": "Benefit",
+                "evidence": "Types of Benefits: Grants"
+            },
+            {
+                "name": "Assistant Agricultural officer at the Village Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The application is to be submitted to: Assistant Agricultural officer at the Village Level"
+            }
+        ],
+        "rejected_entities": [
+            {
+                "entity": {
+                    "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "The application is to be submitted to: Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "The Assistant Director of Agriculture at the Block Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "The application is to be submitted to: The Assistant Director of Agriculture at the Block Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "The Joint Director of Agriculture at the District Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "The application is to be submitted to: The Joint Director of Agriculture at the District Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            }
+        ]
+    },
+    {
+        "scheme_name": "Stamp duty exemption on mortgaged and pledged documents",
+        "scheme_id": "OA==",
+        "source": "https://www.tn.gov.in/scheme_details.php?id=OA==",
+        "raw_entity_count": 6,
+        "validated_entity_count": 6,
+        "rejected_entity_count": 0,
+        "recovered_entity_count": 0,
+        "entities": [
+            {
+                "name": "Stamp duty exemption on mortgaged and pledged documents",
+                "type": "Scheme",
+                "evidence": "Scheme Title/Name: Stamp duty exemption on mortgaged and pledged documents"
+            },
+            {
+                "name": "Agriculture - Farmers Welfare Department",
+                "type": "Department",
+                "evidence": "Concerned Department: Agriculture - Farmers Welfare Department"
+            },
+            {
+                "name": "State",
+                "type": "Sponsor",
+                "evidence": "Sponsered By: State"
+            },
+            {
+                "name": "Manufacturers",
+                "type": "Beneficiary",
+                "evidence": "Beneficiaries: Manufacturers"
+            },
+            {
+                "name": "Incentives",
+                "type": "Benefit",
+                "evidence": "Types of Benefits: Incentives"
+            },
+            {
+                "name": "100%",
+                "type": "Funding",
+                "evidence": "Quantum of incentives-100%"
+            }
+        ],
+        "rejected_entities": []
+    },
+    {
+        "scheme_name": "Distribution of Gypsum - Oil Seeds",
+        "scheme_id": "MTU0NA==",
+        "source": "https://www.tn.gov.in/scheme_details.php?id=MTU0NA==",
+        "raw_entity_count": 11,
+        "validated_entity_count": 8,
+        "rejected_entity_count": 3,
+        "recovered_entity_count": 0,
+        "entities": [
+            {
+                "name": "Distribution of Gypsum - Oil Seeds",
+                "type": "Scheme",
+                "evidence": "Scheme Title/Name: Distribution of Gypsum - Oil Seeds"
+            },
+            {
+                "name": "Agriculture - Farmers Welfare Department",
+                "type": "Department",
+                "evidence": "Concerned Department: Agriculture - Farmers Welfare Department"
+            },
+            {
+                "name": "State",
+                "type": "Sponsor",
+                "evidence": "Sponsered By: State"
+            },
+            {
+                "name": "Farmers",
+                "type": "Beneficiary",
+                "evidence": "Beneficiaries: Farmers"
+            },
+            {
+                "name": "Subsidy",
+                "type": "Benefit",
+                "evidence": "Types of Benefits: Subsidy"
+            },
+            {
+                "name": "50% of the cost of material plus transport limited to Rs. 750/- per ha whichever is less",
+                "type": "Funding",
+                "evidence": "Funding Pattern: 50% of the cost of material plus transport limited to Rs. 750/- per ha whichever is less."
+            },
+            {
+                "name": "Assistant Agricultural officer at the Village Level",
+                "type": "ApplicationAuthority",
+                "evidence": "Application is to be submitted to: Assistant Agricultural officer at the Village Level"
+            },
+            {
+                "name": "Those farmers who produce and supply Foundation and Certified Class seeds to the Department",
+                "type": "Eligibility",
+                "evidence": "Those farmers who produce and supply Foundation and Certified Class seeds to the Department are elligible to avail of the benefit"
+            }
+        ],
+        "rejected_entities": [
+            {
+                "entity": {
+                    "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "Application is to be submitted to: Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "The Assistant Director of Agriculture at the Block Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "Application is to be submitted to: The Assistant Director of Agriculture at the Block Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "The Joint Director of Agriculture at the District Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "Application is to be submitted to: The Joint Director of Agriculture at the District Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            }
+        ]
+    },
+    {
+        "scheme_name": "Production of Certified Seeds of Maize",
+        "scheme_id": "OTAw",
+        "source": "https://www.tn.gov.in/scheme_details.php?id=OTAw",
+        "raw_entity_count": 32,
+        "validated_entity_count": 28,
+        "rejected_entity_count": 4,
+        "recovered_entity_count": 0,
+        "entities": [
+            {
+                "name": "Production of Certified Seeds of Maize",
+                "type": "Scheme",
+                "evidence": "Scheme Title/Name: Production of Certified Seeds of Maize"
+            },
+            {
+                "name": "Agriculture - Farmers Welfare Department",
+                "type": "Department",
+                "evidence": "Concerned Department: Agriculture - Farmers Welfare Department"
+            },
+            {
+                "name": "State",
+                "type": "Sponsor",
+                "evidence": "Sponsered By: State"
+            },
+            {
+                "name": "Farmers",
+                "type": "Beneficiary",
+                "evidence": "Beneficiaries: Farmers"
+            },
+            {
+                "name": "Subsidy",
+                "type": "Benefit",
+                "evidence": "Types of Benefits: Subsidy"
+            },
+            {
+                "name": "Rs.1000/- per Quintal",
+                "type": "Funding",
+                "evidence": "Funding Pattern: Rs.1000/- per Quintal"
+            },
+            {
+                "name": "Coimbatore",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Dindigul",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Erode",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Dharmapuri",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Krishnagiri",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Namakkal",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Perambalur",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Virudhunagar",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Theni",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Villupuram",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Vellore",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Salem",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Pudukkottai",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Madurai",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Sivagangai",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Trichy",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Tirunelveli",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Thoothukudi",
+                "type": "District",
+                "evidence": "in the Districts of Coimbatore, Dindigul, Erode, Dharmapuri, Krishnagiri, Namakkal, Perambalur, Virudhunagar, Theni, Villupuram, Vellore, Salem, Pudukkottai, Madurai, Sivagangai, Trichy, Tirunelveli and Thoothukudi."
+            },
+            {
+                "name": "Assistant Agricultural officer at the Village Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The application is to be submitted to: Assistant Agricultural officer at the Village Level"
+            },
+            {
+                "name": "maize growing farmers",
+                "type": "Eligibility",
+                "evidence": "All maize growing farmers are eligible to avail of the subsidy under this scheme"
+            },
+            {
+                "name": "Small/Marginal farmers",
+                "type": "PriorityGroup",
+                "evidence": "Preference will be given to Small/Marginal farmers"
+            },
+            {
+                "name": "SC/ST farmers",
+                "type": "PriorityGroup",
+                "evidence": "24% flow to SC/ST farmers will be ensured"
+            }
+        ],
+        "rejected_entities": [
+            {
+                "entity": {
+                    "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "The application is to be submitted to: Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "The Assistant Director of Agriculture at the Block Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "The application is to be submitted to: The Assistant Director of Agriculture at the Block Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "The Joint Director of Agriculture at the District Level",
+                    "type": "ApplicationAuthority",
+                    "evidence": "The application is to be submitted to: The Joint Director of Agriculture at the District Level"
+                },
+                "reason": "Unsupported or empty evidence"
+            },
+            {
+                "entity": {
+                    "name": "women farmers/ women groups",
+                    "type": "PriorityGroup",
+                    "evidence": "20% flow to women farmers/ women groups will be ensured"
+                },
+                "reason": "Unsupported or empty evidence"
+            }
+        ]
+    },
+    {
+        "scheme_name": "Organizing Block Demonstration",
+        "scheme_id": "MTIyOA==",
+        "source": "https://www.tn.gov.in/scheme_details.php?id=MTIyOA==",
+        "raw_entity_count": 13,
+        "validated_entity_count": 15,
+        "rejected_entity_count": 0,
+        "recovered_entity_count": 2,
+        "entities": [
+            {
+                "name": "Agriculture - Farmers Welfare Department",
+                "type": "Department",
+                "evidence": "Concerned Department: Agriculture - Farmers Welfare Department"
+            },
+            {
+                "name": "State",
+                "type": "Sponsor",
+                "evidence": "Sponsered By: State"
+            },
+            {
+                "name": "Farmers",
+                "type": "Beneficiary",
+                "evidence": "Beneficiaries: Farmers"
+            },
+            {
+                "name": "Subsidy",
+                "type": "Benefit",
+                "evidence": "Types of Benefits: Subsidy"
+            },
+            {
+                "name": "50%",
+                "type": "Funding",
+                "evidence": "A subsidy of 50% on the cost of inputs required to layout the demonstration"
+            },
+            {
+                "name": "Rs.2000/-",
+                "type": "Funding",
+                "evidence": "or Rs.2000/- whichever is less"
+            },
+            {
+                "name": "Pulses",
+                "type": "Crop",
+                "evidence": "All farmers who raise seed farms with Pulses crop are eligible to avail the subsidy"
+            },
+            {
+                "name": "Assistant Agricultural officer at the Village Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Application is to be submitted to: Assistant Agricultural officer at the Village Level"
+            },
+            {
+                "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+            },
+            {
+                "name": "The Assistant Director of Agriculture at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Assistant Director of Agriculture at the Block Level"
+            },
+            {
+                "name": "The Joint Director of Agriculture at the District Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Joint Director of Agriculture at the District Level"
+            },
+            {
+                "name": "All farmers who raise seed farms with Pulses crop are eligible to avail the subsidy subject to availability of funds",
+                "type": "Eligibility",
+                "evidence": "All farmers who raise seed farms with Pulses crop are eligible to avail the subsidy subject to availability of funds"
+            },
+            {
+                "name": "SC/ST",
+                "type": "PriorityGroup",
+                "evidence": "SC/ST 24%"
+            },
+            {
+                "name": "farmers who raise seed farms with Pulses crop",
+                "type": "Eligibility",
+                "evidence": "All farmers who raise seed farms with Pulses crop are eligible"
+            },
+            {
+                "name": "Organizing Block Demonstration",
+                "type": "Scheme",
+                "evidence": "Scheme Title/Name:\nOrganizing Block Demonstration"
+            }
+        ],
+        "rejected_entities": []
+    }
+]

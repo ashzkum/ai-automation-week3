@@ -1,0 +1,1391 @@
+{
+    "processed_schemes": 53,
+    "original_entities": 585,
+    "newly_recovered": 68,
+    "final_entities": 653,
+    "remaining_rejected": 28,
+    "recovered_by_type": {
+        "ApplicationAuthority": 66,
+        "Sponsor": 2
+    },
+    "unresolved_by_type": {
+        "Eligibility": 5,
+        "Funding": 2,
+        "District": 17,
+        "PriorityGroup": 3,
+        "ApplicationAuthority": 1
+    },
+    "entity_distribution": {
+        "Department": 53,
+        "Scheme": 53,
+        "Sponsor": 53,
+        "Funding": 55,
+        "Beneficiary": 53,
+        "Benefit": 64,
+        "Eligibility": 62,
+        "District": 76,
+        "ApplicationAuthority": 122,
+        "PriorityGroup": 38,
+        "Crop": 24
+    },
+    "recovered_entities": [
+        {
+            "scheme_id": "MTU2Ng==",
+            "scheme_name": "Training to Farmers",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTU2Ng==",
+            "original_entity": {
+                "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The application is to be submitted to: Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+            },
+            "repaired_entity": {
+                "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+            }
+        },
+        {
+            "scheme_id": "MTU2Ng==",
+            "scheme_name": "Training to Farmers",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTU2Ng==",
+            "original_entity": {
+                "name": "The Assistant Director of Agriculture at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The application is to be submitted to: The Assistant Director of Agriculture at the Block Level"
+            },
+            "repaired_entity": {
+                "name": "The Assistant Director of Agriculture at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Assistant Director of Agriculture at the Block Level"
+            }
+        },
+        {
+            "scheme_id": "MTU2Ng==",
+            "scheme_name": "Training to Farmers",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTU2Ng==",
+            "original_entity": {
+                "name": "The Joint Director of Agriculture at the District Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The application is to be submitted to: The Joint Director of Agriculture at the District Level"
+            },
+            "repaired_entity": {
+                "name": "The Joint Director of Agriculture at the District Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Joint Director of Agriculture at the District Level"
+            }
+        },
+        {
+            "scheme_id": "ODAz",
+            "scheme_name": "Production of Foundation and Certified Seeds",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=ODAz",
+            "original_entity": {
+                "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "Application is to be submitted to: Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+            },
+            "repaired_entity": {
+                "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+            }
+        },
+        {
+            "scheme_id": "ODAz",
+            "scheme_name": "Production of Foundation and Certified Seeds",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=ODAz",
+            "original_entity": {
+                "name": "The Assistant Director of Agriculture at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "Application is to be submitted to: The Assistant Director of Agriculture at the Block Level"
+            },
+            "repaired_entity": {
+                "name": "The Assistant Director of Agriculture at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Assistant Director of Agriculture at the Block Level"
+            }
+        },
+        {
+            "scheme_id": "ODAz",
+            "scheme_name": "Production of Foundation and Certified Seeds",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=ODAz",
+            "original_entity": {
+                "name": "The Joint Director of Agriculture at the District Level",
+                "type": "ApplicationAuthority",
+                "evidence": "Application is to be submitted to: The Joint Director of Agriculture at the District Level"
+            },
+            "repaired_entity": {
+                "name": "The Joint Director of Agriculture at the District Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Joint Director of Agriculture at the District Level"
+            }
+        },
+        {
+            "scheme_id": "MTI4MA==",
+            "scheme_name": "Distribution of Nuclear Poly Hedrosis Virus",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTI4MA==",
+            "original_entity": {
+                "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Application is to be submitted to: Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+            },
+            "repaired_entity": {
+                "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+            }
+        },
+        {
+            "scheme_id": "MTI4MA==",
+            "scheme_name": "Distribution of Nuclear Poly Hedrosis Virus",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTI4MA==",
+            "original_entity": {
+                "name": "The Assistant Director of Agriculture at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Application is to be submitted to: The Assistant Director of Agriculture at the Block Level"
+            },
+            "repaired_entity": {
+                "name": "The Assistant Director of Agriculture at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Assistant Director of Agriculture at the Block Level"
+            }
+        },
+        {
+            "scheme_id": "MTI4MA==",
+            "scheme_name": "Distribution of Nuclear Poly Hedrosis Virus",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTI4MA==",
+            "original_entity": {
+                "name": "The Joint Director of Agriculture at the District Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Application is to be submitted to: The Joint Director of Agriculture at the District Level"
+            },
+            "repaired_entity": {
+                "name": "The Joint Director of Agriculture at the District Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Joint Director of Agriculture at the District Level"
+            }
+        },
+        {
+            "scheme_id": "MTQ1MQ==",
+            "scheme_name": "Distribution of Rhizobium Packets - Oilseeds",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTQ1MQ==",
+            "original_entity": {
+                "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "Application is to be submitted to: Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+            },
+            "repaired_entity": {
+                "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+            }
+        },
+        {
+            "scheme_id": "MTQ1MQ==",
+            "scheme_name": "Distribution of Rhizobium Packets - Oilseeds",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTQ1MQ==",
+            "original_entity": {
+                "name": "The Assistant Director of Agriculture at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "Application is to be submitted to: The Assistant Director of Agriculture at the Block Level"
+            },
+            "repaired_entity": {
+                "name": "The Assistant Director of Agriculture at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Assistant Director of Agriculture at the Block Level"
+            }
+        },
+        {
+            "scheme_id": "MTQ1MQ==",
+            "scheme_name": "Distribution of Rhizobium Packets - Oilseeds",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTQ1MQ==",
+            "original_entity": {
+                "name": "The Joint Director of Agriculture at the District Level",
+                "type": "ApplicationAuthority",
+                "evidence": "Application is to be submitted to: The Joint Director of Agriculture at the District Level"
+            },
+            "repaired_entity": {
+                "name": "The Joint Director of Agriculture at the District Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Joint Director of Agriculture at the District Level"
+            }
+        },
+        {
+            "scheme_id": "MTQ1Mg==",
+            "scheme_name": "Production of Foundation Seeds",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTQ1Mg==",
+            "original_entity": {
+                "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Application is to be submitted to: Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+            },
+            "repaired_entity": {
+                "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+            }
+        },
+        {
+            "scheme_id": "MTQ1Mg==",
+            "scheme_name": "Production of Foundation Seeds",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTQ1Mg==",
+            "original_entity": {
+                "name": "The Assistant Director of Agriculture at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Application is to be submitted to: The Assistant Director of Agriculture at the Block Level"
+            },
+            "repaired_entity": {
+                "name": "The Assistant Director of Agriculture at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Assistant Director of Agriculture at the Block Level"
+            }
+        },
+        {
+            "scheme_id": "MTQ1Mg==",
+            "scheme_name": "Production of Foundation Seeds",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTQ1Mg==",
+            "original_entity": {
+                "name": "The Joint Director of Agriculture at the District Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Application is to be submitted to: The Joint Director of Agriculture at the District Level"
+            },
+            "repaired_entity": {
+                "name": "The Joint Director of Agriculture at the District Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Joint Director of Agriculture at the District Level"
+            }
+        },
+        {
+            "scheme_id": "MTQ5MQ==",
+            "scheme_name": "Distribution of Gypsum",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTQ5MQ==",
+            "original_entity": {
+                "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Application is to be submitted to: Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+            },
+            "repaired_entity": {
+                "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+            }
+        },
+        {
+            "scheme_id": "MTQ5MQ==",
+            "scheme_name": "Distribution of Gypsum",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTQ5MQ==",
+            "original_entity": {
+                "name": "The Assistant Director of Agriculture at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Application is to be submitted to: The Assistant Director of Agriculture at the Block Level"
+            },
+            "repaired_entity": {
+                "name": "The Assistant Director of Agriculture at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Assistant Director of Agriculture at the Block Level"
+            }
+        },
+        {
+            "scheme_id": "MTQ5MQ==",
+            "scheme_name": "Distribution of Gypsum",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTQ5MQ==",
+            "original_entity": {
+                "name": "The Joint Director of Agriculture at the District Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Application is to be submitted to: The Joint Director of Agriculture at the District Level"
+            },
+            "repaired_entity": {
+                "name": "The Joint Director of Agriculture at the District Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Joint Director of Agriculture at the District Level"
+            }
+        },
+        {
+            "scheme_id": "MTQzNw==",
+            "scheme_name": "Distribution of manually operated Plant Protection Equipment",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTQzNw==",
+            "original_entity": {
+                "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Application is to be submitted to: Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+            },
+            "repaired_entity": {
+                "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+            }
+        },
+        {
+            "scheme_id": "MTQzNw==",
+            "scheme_name": "Distribution of manually operated Plant Protection Equipment",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTQzNw==",
+            "original_entity": {
+                "name": "The Assistant Director of Agriculture at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Application is to be submitted to: The Assistant Director of Agriculture at the Block Level"
+            },
+            "repaired_entity": {
+                "name": "The Assistant Director of Agriculture at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Assistant Director of Agriculture at the Block Level"
+            }
+        },
+        {
+            "scheme_id": "MTQzNw==",
+            "scheme_name": "Distribution of manually operated Plant Protection Equipment",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTQzNw==",
+            "original_entity": {
+                "name": "The Joint Director of Agriculture at the District Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Application is to be submitted to: The Joint Director of Agriculture at the District Level"
+            },
+            "repaired_entity": {
+                "name": "The Joint Director of Agriculture at the District Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Joint Director of Agriculture at the District Level"
+            }
+        },
+        {
+            "scheme_id": "MTMxNA==",
+            "scheme_name": "Pipes carrying water from source to field - Pulses ISPOM",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTMxNA==",
+            "original_entity": {
+                "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Application is to be submitted to: Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+            },
+            "repaired_entity": {
+                "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+            }
+        },
+        {
+            "scheme_id": "MTMxNA==",
+            "scheme_name": "Pipes carrying water from source to field - Pulses ISPOM",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTMxNA==",
+            "original_entity": {
+                "name": "The Assistant Director of Agriculture at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Application is to be submitted to: The Assistant Director of Agriculture at the Block Level"
+            },
+            "repaired_entity": {
+                "name": "The Assistant Director of Agriculture at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Assistant Director of Agriculture at the Block Level"
+            }
+        },
+        {
+            "scheme_id": "MTMxNA==",
+            "scheme_name": "Pipes carrying water from source to field - Pulses ISPOM",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTMxNA==",
+            "original_entity": {
+                "name": "The Joint Director of Agriculture at the District Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Application is to be submitted to: The Joint Director of Agriculture at the District Level"
+            },
+            "repaired_entity": {
+                "name": "The Joint Director of Agriculture at the District Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Joint Director of Agriculture at the District Level"
+            }
+        },
+        {
+            "scheme_id": "OTE2",
+            "scheme_name": "Distribution of Rhizobium",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=OTE2",
+            "original_entity": {
+                "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Application is to be submitted to: Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+            },
+            "repaired_entity": {
+                "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+            }
+        },
+        {
+            "scheme_id": "OTE2",
+            "scheme_name": "Distribution of Rhizobium",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=OTE2",
+            "original_entity": {
+                "name": "The Assistant Director of Agriculture at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Application is to be submitted to: The Assistant Director of Agriculture at the Block Level"
+            },
+            "repaired_entity": {
+                "name": "The Assistant Director of Agriculture at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Assistant Director of Agriculture at the Block Level"
+            }
+        },
+        {
+            "scheme_id": "OTE2",
+            "scheme_name": "Distribution of Rhizobium",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=OTE2",
+            "original_entity": {
+                "name": "The Joint Director of Agriculture at the District Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Application is to be submitted to: The Joint Director of Agriculture at the District Level"
+            },
+            "repaired_entity": {
+                "name": "The Joint Director of Agriculture at the District Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Joint Director of Agriculture at the District Level"
+            }
+        },
+        {
+            "scheme_id": "MTA1OQ==",
+            "scheme_name": "Training of Farmers on Pulses Production Technologies",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTA1OQ==",
+            "original_entity": {
+                "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Application is to be submitted to: Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+            },
+            "repaired_entity": {
+                "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+            }
+        },
+        {
+            "scheme_id": "MTA1OQ==",
+            "scheme_name": "Training of Farmers on Pulses Production Technologies",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTA1OQ==",
+            "original_entity": {
+                "name": "The Assistant Director of Agriculture at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Application is to be submitted to: The Assistant Director of Agriculture at the Block Level"
+            },
+            "repaired_entity": {
+                "name": "The Assistant Director of Agriculture at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Assistant Director of Agriculture at the Block Level"
+            }
+        },
+        {
+            "scheme_id": "MTA1OQ==",
+            "scheme_name": "Training of Farmers on Pulses Production Technologies",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTA1OQ==",
+            "original_entity": {
+                "name": "The Joint Director of Agriculture at the District Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Application is to be submitted to: The Joint Director of Agriculture at the District Level"
+            },
+            "repaired_entity": {
+                "name": "The Joint Director of Agriculture at the District Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Joint Director of Agriculture at the District Level"
+            }
+        },
+        {
+            "scheme_id": "OTIw",
+            "scheme_name": "Distribution of Certified seeds - Oil Seeds",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=OTIw",
+            "original_entity": {
+                "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "Application is to be submitted to: Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+            },
+            "repaired_entity": {
+                "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+            }
+        },
+        {
+            "scheme_id": "OTIw",
+            "scheme_name": "Distribution of Certified seeds - Oil Seeds",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=OTIw",
+            "original_entity": {
+                "name": "The Assistant Director of Agriculture at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "Application is to be submitted to: The Assistant Director of Agriculture at the Block Level"
+            },
+            "repaired_entity": {
+                "name": "The Assistant Director of Agriculture at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Assistant Director of Agriculture at the Block Level"
+            }
+        },
+        {
+            "scheme_id": "OTIw",
+            "scheme_name": "Distribution of Certified seeds - Oil Seeds",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=OTIw",
+            "original_entity": {
+                "name": "The Joint Director of Agriculture at the District Level",
+                "type": "ApplicationAuthority",
+                "evidence": "Application is to be submitted to: The Joint Director of Agriculture at the District Level"
+            },
+            "repaired_entity": {
+                "name": "The Joint Director of Agriculture at the District Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Joint Director of Agriculture at the District Level"
+            }
+        },
+        {
+            "scheme_id": "MTE0Mw==",
+            "scheme_name": "Organizing Block Demonstration through Department and also through TNAU",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTE0Mw==",
+            "original_entity": {
+                "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The application is to be submitted to: Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+            },
+            "repaired_entity": {
+                "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+            }
+        },
+        {
+            "scheme_id": "MTE0Mw==",
+            "scheme_name": "Organizing Block Demonstration through Department and also through TNAU",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTE0Mw==",
+            "original_entity": {
+                "name": "The Assistant Director of Agriculture at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The application is to be submitted to: The Assistant Director of Agriculture at the Block Level"
+            },
+            "repaired_entity": {
+                "name": "The Assistant Director of Agriculture at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Assistant Director of Agriculture at the Block Level"
+            }
+        },
+        {
+            "scheme_id": "MTE0Mw==",
+            "scheme_name": "Organizing Block Demonstration through Department and also through TNAU",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTE0Mw==",
+            "original_entity": {
+                "name": "The Joint Director of Agriculture at the District Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The application is to be submitted to: The Joint Director of Agriculture at the District Level"
+            },
+            "repaired_entity": {
+                "name": "The Joint Director of Agriculture at the District Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Joint Director of Agriculture at the District Level"
+            }
+        },
+        {
+            "scheme_id": "MTQyMQ==",
+            "scheme_name": "Production of Certified Seeds",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTQyMQ==",
+            "original_entity": {
+                "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Application is to be submitted to: Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+            },
+            "repaired_entity": {
+                "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+            }
+        },
+        {
+            "scheme_id": "MTQyMQ==",
+            "scheme_name": "Production of Certified Seeds",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTQyMQ==",
+            "original_entity": {
+                "name": "The Assistant Director of Agriculture at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Application is to be submitted to: The Assistant Director of Agriculture at the Block Level"
+            },
+            "repaired_entity": {
+                "name": "The Assistant Director of Agriculture at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Assistant Director of Agriculture at the Block Level"
+            }
+        },
+        {
+            "scheme_id": "MTQyMQ==",
+            "scheme_name": "Production of Certified Seeds",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTQyMQ==",
+            "original_entity": {
+                "name": "The Joint Director of Agriculture at the District Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Application is to be submitted to: The Joint Director of Agriculture at the District Level"
+            },
+            "repaired_entity": {
+                "name": "The Joint Director of Agriculture at the District Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Joint Director of Agriculture at the District Level"
+            }
+        },
+        {
+            "scheme_id": "MTUwMg==",
+            "scheme_name": "Organizing Block demonstration on Polythene mulch Technology in Groundnut",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTUwMg==",
+            "original_entity": {
+                "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "Application is to be submitted to: Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+            },
+            "repaired_entity": {
+                "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+            }
+        },
+        {
+            "scheme_id": "MTUwMg==",
+            "scheme_name": "Organizing Block demonstration on Polythene mulch Technology in Groundnut",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTUwMg==",
+            "original_entity": {
+                "name": "The Assistant Director of Agriculture at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "Application is to be submitted to: The Assistant Director of Agriculture at the Block Level"
+            },
+            "repaired_entity": {
+                "name": "The Assistant Director of Agriculture at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Assistant Director of Agriculture at the Block Level"
+            }
+        },
+        {
+            "scheme_id": "MTUwMg==",
+            "scheme_name": "Organizing Block demonstration on Polythene mulch Technology in Groundnut",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTUwMg==",
+            "original_entity": {
+                "name": "The Joint Director of Agriculture at the District Level",
+                "type": "ApplicationAuthority",
+                "evidence": "Application is to be submitted to: The Joint Director of Agriculture at the District Level"
+            },
+            "repaired_entity": {
+                "name": "The Joint Director of Agriculture at the District Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Joint Director of Agriculture at the District Level"
+            }
+        },
+        {
+            "scheme_id": "ODIy",
+            "scheme_name": "Distribution of Minikits at free of cost",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=ODIy",
+            "original_entity": {
+                "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The application is to be submitted to: Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+            },
+            "repaired_entity": {
+                "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+            }
+        },
+        {
+            "scheme_id": "ODIy",
+            "scheme_name": "Distribution of Minikits at free of cost",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=ODIy",
+            "original_entity": {
+                "name": "The Assistant Director of Agriculture at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The application is to be submitted to: The Assistant Director of Agriculture at the Block Level"
+            },
+            "repaired_entity": {
+                "name": "The Assistant Director of Agriculture at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Assistant Director of Agriculture at the Block Level"
+            }
+        },
+        {
+            "scheme_id": "ODIy",
+            "scheme_name": "Distribution of Minikits at free of cost",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=ODIy",
+            "original_entity": {
+                "name": "The Joint Director of Agriculture at the District Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The application is to be submitted to: The Joint Director of Agriculture at the District Level"
+            },
+            "repaired_entity": {
+                "name": "The Joint Director of Agriculture at the District Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Joint Director of Agriculture at the District Level"
+            }
+        },
+        {
+            "scheme_id": "MTA0NA==",
+            "scheme_name": "Farmers Training",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTA0NA==",
+            "original_entity": {
+                "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The application is to be submitted to: Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+            },
+            "repaired_entity": {
+                "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+            }
+        },
+        {
+            "scheme_id": "MTA0NA==",
+            "scheme_name": "Farmers Training",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTA0NA==",
+            "original_entity": {
+                "name": "The Assistant Director of Agriculture at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The application is to be submitted to: The Assistant Director of Agriculture at the Block Level"
+            },
+            "repaired_entity": {
+                "name": "The Assistant Director of Agriculture at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Assistant Director of Agriculture at the Block Level"
+            }
+        },
+        {
+            "scheme_id": "MTA0NA==",
+            "scheme_name": "Farmers Training",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTA0NA==",
+            "original_entity": {
+                "name": "The Joint Director of Agriculture at the District Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The application is to be submitted to: The Joint Director of Agriculture at the District Level"
+            },
+            "repaired_entity": {
+                "name": "The Joint Director of Agriculture at the District Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Joint Director of Agriculture at the District Level"
+            }
+        },
+        {
+            "scheme_id": "MTE3",
+            "scheme_name": "Farm Production System and micro enterprises - Sponsored By State Govt",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTE3",
+            "original_entity": {
+                "name": "State",
+                "type": "Sponsor",
+                "evidence": "Sponsored By: State"
+            },
+            "repaired_entity": {
+                "name": "State",
+                "type": "Sponsor",
+                "evidence": "State"
+            }
+        },
+        {
+            "scheme_id": "MTQyMw==",
+            "scheme_name": "Distribution of Certified Seeds of maize",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTQyMw==",
+            "original_entity": {
+                "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The application is to be submitted to: Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+            },
+            "repaired_entity": {
+                "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+            }
+        },
+        {
+            "scheme_id": "MTQyMw==",
+            "scheme_name": "Distribution of Certified Seeds of maize",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTQyMw==",
+            "original_entity": {
+                "name": "The Assistant Director of Agriculture at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The application is to be submitted to: The Assistant Director of Agriculture at the Block Level"
+            },
+            "repaired_entity": {
+                "name": "The Assistant Director of Agriculture at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Assistant Director of Agriculture at the Block Level"
+            }
+        },
+        {
+            "scheme_id": "MTQyMw==",
+            "scheme_name": "Distribution of Certified Seeds of maize",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTQyMw==",
+            "original_entity": {
+                "name": "The Joint Director of Agriculture at the District Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The application is to be submitted to: The Joint Director of Agriculture at the District Level"
+            },
+            "repaired_entity": {
+                "name": "The Joint Director of Agriculture at the District Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Joint Director of Agriculture at the District Level"
+            }
+        },
+        {
+            "scheme_id": "MTA5Mw==",
+            "scheme_name": "Farmers Interest Group (FIG)",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTA5Mw==",
+            "original_entity": {
+                "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The application is to be submitted to: Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+            },
+            "repaired_entity": {
+                "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+            }
+        },
+        {
+            "scheme_id": "MTA5Mw==",
+            "scheme_name": "Farmers Interest Group (FIG)",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTA5Mw==",
+            "original_entity": {
+                "name": "The Assistant Director of Agriculture at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The application is to be submitted to: The Assistant Director of Agriculture at the Block Level"
+            },
+            "repaired_entity": {
+                "name": "The Assistant Director of Agriculture at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Assistant Director of Agriculture at the Block Level"
+            }
+        },
+        {
+            "scheme_id": "MTA5Mw==",
+            "scheme_name": "Farmers Interest Group (FIG)",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTA5Mw==",
+            "original_entity": {
+                "name": "The Joint Director of Agriculture at the District Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The application is to be submitted to: The Joint Director of Agriculture at the District Level"
+            },
+            "repaired_entity": {
+                "name": "The Joint Director of Agriculture at the District Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Joint Director of Agriculture at the District Level"
+            }
+        },
+        {
+            "scheme_id": "MTU2OQ==",
+            "scheme_name": "Pipes carrying water from source to field",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTU2OQ==",
+            "original_entity": {
+                "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The application is to be submitted to: Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+            },
+            "repaired_entity": {
+                "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+            }
+        },
+        {
+            "scheme_id": "MTU2OQ==",
+            "scheme_name": "Pipes carrying water from source to field",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTU2OQ==",
+            "original_entity": {
+                "name": "The Assistant Director of Agriculture at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The application is to be submitted to: The Assistant Director of Agriculture at the Block Level"
+            },
+            "repaired_entity": {
+                "name": "The Assistant Director of Agriculture at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Assistant Director of Agriculture at the Block Level"
+            }
+        },
+        {
+            "scheme_id": "MTU2OQ==",
+            "scheme_name": "Pipes carrying water from source to field",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTU2OQ==",
+            "original_entity": {
+                "name": "The Joint Director of Agriculture at the District Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The application is to be submitted to: The Joint Director of Agriculture at the District Level"
+            },
+            "repaired_entity": {
+                "name": "The Joint Director of Agriculture at the District Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Joint Director of Agriculture at the District Level"
+            }
+        },
+        {
+            "scheme_id": "MTE4",
+            "scheme_name": "Livelihood activities for asset less persons - Sponsored By State Govt",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTE4",
+            "original_entity": {
+                "name": "State",
+                "type": "Sponsor",
+                "evidence": "Sponsored By: State"
+            },
+            "repaired_entity": {
+                "name": "State",
+                "type": "Sponsor",
+                "evidence": "State"
+            }
+        },
+        {
+            "scheme_id": "MTQ2MQ==",
+            "scheme_name": "Integrated Pest Management Demonstration cum Training",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTQ2MQ==",
+            "original_entity": {
+                "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The application is to be submitted to: Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+            },
+            "repaired_entity": {
+                "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+            }
+        },
+        {
+            "scheme_id": "MTQ2MQ==",
+            "scheme_name": "Integrated Pest Management Demonstration cum Training",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTQ2MQ==",
+            "original_entity": {
+                "name": "The Assistant Director of Agriculture at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The application is to be submitted to: The Assistant Director of Agriculture at the Block Level"
+            },
+            "repaired_entity": {
+                "name": "The Assistant Director of Agriculture at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Assistant Director of Agriculture at the Block Level"
+            }
+        },
+        {
+            "scheme_id": "MTQ2MQ==",
+            "scheme_name": "Integrated Pest Management Demonstration cum Training",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTQ2MQ==",
+            "original_entity": {
+                "name": "The Joint Director of Agriculture at the District Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The application is to be submitted to: The Joint Director of Agriculture at the District Level"
+            },
+            "repaired_entity": {
+                "name": "The Joint Director of Agriculture at the District Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Joint Director of Agriculture at the District Level"
+            }
+        },
+        {
+            "scheme_id": "MTU0NA==",
+            "scheme_name": "Distribution of Gypsum - Oil Seeds",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTU0NA==",
+            "original_entity": {
+                "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "Application is to be submitted to: Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+            },
+            "repaired_entity": {
+                "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+            }
+        },
+        {
+            "scheme_id": "MTU0NA==",
+            "scheme_name": "Distribution of Gypsum - Oil Seeds",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTU0NA==",
+            "original_entity": {
+                "name": "The Assistant Director of Agriculture at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "Application is to be submitted to: The Assistant Director of Agriculture at the Block Level"
+            },
+            "repaired_entity": {
+                "name": "The Assistant Director of Agriculture at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Assistant Director of Agriculture at the Block Level"
+            }
+        },
+        {
+            "scheme_id": "MTU0NA==",
+            "scheme_name": "Distribution of Gypsum - Oil Seeds",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTU0NA==",
+            "original_entity": {
+                "name": "The Joint Director of Agriculture at the District Level",
+                "type": "ApplicationAuthority",
+                "evidence": "Application is to be submitted to: The Joint Director of Agriculture at the District Level"
+            },
+            "repaired_entity": {
+                "name": "The Joint Director of Agriculture at the District Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Joint Director of Agriculture at the District Level"
+            }
+        },
+        {
+            "scheme_id": "OTAw",
+            "scheme_name": "Production of Certified Seeds of Maize",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=OTAw",
+            "original_entity": {
+                "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The application is to be submitted to: Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+            },
+            "repaired_entity": {
+                "name": "Agricultural Officer / Deputy Agricultural Officer at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "Agricultural Officer / Deputy Agricultural Officer at the Block Level"
+            }
+        },
+        {
+            "scheme_id": "OTAw",
+            "scheme_name": "Production of Certified Seeds of Maize",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=OTAw",
+            "original_entity": {
+                "name": "The Assistant Director of Agriculture at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The application is to be submitted to: The Assistant Director of Agriculture at the Block Level"
+            },
+            "repaired_entity": {
+                "name": "The Assistant Director of Agriculture at the Block Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Assistant Director of Agriculture at the Block Level"
+            }
+        },
+        {
+            "scheme_id": "OTAw",
+            "scheme_name": "Production of Certified Seeds of Maize",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=OTAw",
+            "original_entity": {
+                "name": "The Joint Director of Agriculture at the District Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The application is to be submitted to: The Joint Director of Agriculture at the District Level"
+            },
+            "repaired_entity": {
+                "name": "The Joint Director of Agriculture at the District Level",
+                "type": "ApplicationAuthority",
+                "evidence": "The Joint Director of Agriculture at the District Level"
+            }
+        }
+    ],
+    "unresolved_entities": [
+        {
+            "scheme_id": "Nw==",
+            "scheme_name": "Rebate/ Reimbursement of Stamp duty & Registration charges for Micro and Small Enterprises",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=Nw==",
+            "entity": {
+                "name": "All new Micro and Small Enterprises",
+                "type": "Eligibility",
+                "evidence": "Eligibility criteria: All new Micro and Small Enterprises"
+            },
+            "reason": "Unsupported or empty evidence",
+            "candidate_evidence": "All new Micro and Small Enterprises"
+        },
+        {
+            "scheme_id": "MTQxMg==",
+            "scheme_name": "Under Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTQxMg==",
+            "entity": {
+                "name": "30% flow to Women farmer",
+                "type": "Funding",
+                "evidence": "Funding Pattern: 30% flow to Women farmer"
+            },
+            "reason": "Unsupported or empty evidence",
+            "candidate_evidence": "30% flow to Women farmer"
+        },
+        {
+            "scheme_id": "MTE0Mw==",
+            "scheme_name": "Organizing Block Demonstration through Department and also through TNAU",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTE0Mw==",
+            "entity": {
+                "name": "Dindigul",
+                "type": "District",
+                "evidence": "in the Districts of Dindigul"
+            },
+            "reason": "Unsupported or empty evidence",
+            "candidate_evidence": "Dindigul"
+        },
+        {
+            "scheme_id": "MTE0Mw==",
+            "scheme_name": "Organizing Block Demonstration through Department and also through TNAU",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTE0Mw==",
+            "entity": {
+                "name": "Erode",
+                "type": "District",
+                "evidence": "in the Districts of Erode"
+            },
+            "reason": "Unsupported or empty evidence",
+            "candidate_evidence": "Erode"
+        },
+        {
+            "scheme_id": "MTE0Mw==",
+            "scheme_name": "Organizing Block Demonstration through Department and also through TNAU",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTE0Mw==",
+            "entity": {
+                "name": "Dharmapuri",
+                "type": "District",
+                "evidence": "in the Districts of Dharmapuri"
+            },
+            "reason": "Unsupported or empty evidence",
+            "candidate_evidence": "Dharmapuri"
+        },
+        {
+            "scheme_id": "MTE0Mw==",
+            "scheme_name": "Organizing Block Demonstration through Department and also through TNAU",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTE0Mw==",
+            "entity": {
+                "name": "Krishnagiri",
+                "type": "District",
+                "evidence": "in the Districts of Krishnagiri"
+            },
+            "reason": "Unsupported or empty evidence",
+            "candidate_evidence": "Krishnagiri"
+        },
+        {
+            "scheme_id": "MTE0Mw==",
+            "scheme_name": "Organizing Block Demonstration through Department and also through TNAU",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTE0Mw==",
+            "entity": {
+                "name": "Namakkal",
+                "type": "District",
+                "evidence": "in the Districts of Namakkal"
+            },
+            "reason": "Unsupported or empty evidence",
+            "candidate_evidence": "Namakkal"
+        },
+        {
+            "scheme_id": "MTE0Mw==",
+            "scheme_name": "Organizing Block Demonstration through Department and also through TNAU",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTE0Mw==",
+            "entity": {
+                "name": "Perambalur",
+                "type": "District",
+                "evidence": "in the Districts of Perambalur"
+            },
+            "reason": "Unsupported or empty evidence",
+            "candidate_evidence": "Perambalur"
+        },
+        {
+            "scheme_id": "MTE0Mw==",
+            "scheme_name": "Organizing Block Demonstration through Department and also through TNAU",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTE0Mw==",
+            "entity": {
+                "name": "Virudhunagar",
+                "type": "District",
+                "evidence": "in the Districts of Virudhunagar"
+            },
+            "reason": "Unsupported or empty evidence",
+            "candidate_evidence": "Virudhunagar"
+        },
+        {
+            "scheme_id": "MTE0Mw==",
+            "scheme_name": "Organizing Block Demonstration through Department and also through TNAU",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTE0Mw==",
+            "entity": {
+                "name": "Theni",
+                "type": "District",
+                "evidence": "in the Districts of Theni"
+            },
+            "reason": "Unsupported or empty evidence",
+            "candidate_evidence": "Theni"
+        },
+        {
+            "scheme_id": "MTE0Mw==",
+            "scheme_name": "Organizing Block Demonstration through Department and also through TNAU",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTE0Mw==",
+            "entity": {
+                "name": "Villupuram",
+                "type": "District",
+                "evidence": "in the Districts of Villupuram"
+            },
+            "reason": "Unsupported or empty evidence",
+            "candidate_evidence": "Villupuram"
+        },
+        {
+            "scheme_id": "MTE0Mw==",
+            "scheme_name": "Organizing Block Demonstration through Department and also through TNAU",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTE0Mw==",
+            "entity": {
+                "name": "Vellore",
+                "type": "District",
+                "evidence": "in the Districts of Vellore"
+            },
+            "reason": "Unsupported or empty evidence",
+            "candidate_evidence": "Vellore"
+        },
+        {
+            "scheme_id": "MTE0Mw==",
+            "scheme_name": "Organizing Block Demonstration through Department and also through TNAU",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTE0Mw==",
+            "entity": {
+                "name": "Salem",
+                "type": "District",
+                "evidence": "in the Districts of Salem"
+            },
+            "reason": "Unsupported or empty evidence",
+            "candidate_evidence": "Salem"
+        },
+        {
+            "scheme_id": "MTE0Mw==",
+            "scheme_name": "Organizing Block Demonstration through Department and also through TNAU",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTE0Mw==",
+            "entity": {
+                "name": "Pudukkottai",
+                "type": "District",
+                "evidence": "in the Districts of Pudukkottai"
+            },
+            "reason": "Unsupported or empty evidence",
+            "candidate_evidence": "Pudukkottai"
+        },
+        {
+            "scheme_id": "MTE0Mw==",
+            "scheme_name": "Organizing Block Demonstration through Department and also through TNAU",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTE0Mw==",
+            "entity": {
+                "name": "Madurai",
+                "type": "District",
+                "evidence": "in the Districts of Madurai"
+            },
+            "reason": "Unsupported or empty evidence",
+            "candidate_evidence": "Madurai"
+        },
+        {
+            "scheme_id": "MTE0Mw==",
+            "scheme_name": "Organizing Block Demonstration through Department and also through TNAU",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTE0Mw==",
+            "entity": {
+                "name": "Sivagangai",
+                "type": "District",
+                "evidence": "in the Districts of Sivagangai"
+            },
+            "reason": "Unsupported or empty evidence",
+            "candidate_evidence": "Sivagangai"
+        },
+        {
+            "scheme_id": "MTE0Mw==",
+            "scheme_name": "Organizing Block Demonstration through Department and also through TNAU",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTE0Mw==",
+            "entity": {
+                "name": "Trichy",
+                "type": "District",
+                "evidence": "in the Districts of Trichy"
+            },
+            "reason": "Unsupported or empty evidence",
+            "candidate_evidence": "Trichy"
+        },
+        {
+            "scheme_id": "MTE0Mw==",
+            "scheme_name": "Organizing Block Demonstration through Department and also through TNAU",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTE0Mw==",
+            "entity": {
+                "name": "Tirunelveli",
+                "type": "District",
+                "evidence": "in the Districts of Tirunelveli"
+            },
+            "reason": "Unsupported or empty evidence",
+            "candidate_evidence": "Tirunelveli"
+        },
+        {
+            "scheme_id": "MTE0Mw==",
+            "scheme_name": "Organizing Block Demonstration through Department and also through TNAU",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTE0Mw==",
+            "entity": {
+                "name": "Thoothukudi",
+                "type": "District",
+                "evidence": "in the Districts of Thoothukudi"
+            },
+            "reason": "Unsupported or empty evidence",
+            "candidate_evidence": "Thoothukudi"
+        },
+        {
+            "scheme_id": "ODIy",
+            "scheme_name": "Distribution of Minikits at free of cost",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=ODIy",
+            "entity": {
+                "name": "women farmers/ women groups",
+                "type": "PriorityGroup",
+                "evidence": "20% flow to women farmers/ women groups will be ensured"
+            },
+            "reason": "Unsupported or empty evidence",
+            "candidate_evidence": "women farmers/ women groups"
+        },
+        {
+            "scheme_id": "MTA0NA==",
+            "scheme_name": "Farmers Training",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTA0NA==",
+            "entity": {
+                "name": "Income",
+                "type": "Eligibility",
+                "evidence": "Eligibility criteria: Income:"
+            },
+            "reason": "Standalone eligibility field label",
+            "candidate_evidence": "Income"
+        },
+        {
+            "scheme_id": "MTA0NA==",
+            "scheme_name": "Farmers Training",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTA0NA==",
+            "entity": {
+                "name": "Age From",
+                "type": "Eligibility",
+                "evidence": "Eligibility criteria: Age From:"
+            },
+            "reason": "Unsupported or empty evidence",
+            "candidate_evidence": "Age From"
+        },
+        {
+            "scheme_id": "MTA0NA==",
+            "scheme_name": "Farmers Training",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTA0NA==",
+            "entity": {
+                "name": "Age To",
+                "type": "Eligibility",
+                "evidence": "Eligibility criteria: Age To:"
+            },
+            "reason": "Unsupported or empty evidence",
+            "candidate_evidence": "Age To"
+        },
+        {
+            "scheme_id": "MTA0NA==",
+            "scheme_name": "Farmers Training",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTA0NA==",
+            "entity": {
+                "name": "Community",
+                "type": "Eligibility",
+                "evidence": "Eligibility criteria: Community:"
+            },
+            "reason": "Unsupported or empty evidence",
+            "candidate_evidence": "Community"
+        },
+        {
+            "scheme_id": "MTM=",
+            "scheme_name": "Low Tension power tariff subsidy",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTM=",
+            "entity": {
+                "name": "20%",
+                "type": "Funding",
+                "evidence": "Funding Pattern: 20% on power consumption charges for 36 months from Date of Commence ment of Production or date of power connection whichever is later."
+            },
+            "reason": "Unsupported or empty evidence",
+            "candidate_evidence": "20%"
+        },
+        {
+            "scheme_id": "MTM=",
+            "scheme_name": "Low Tension power tariff subsidy",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTM=",
+            "entity": {
+                "name": "TNEB",
+                "type": "ApplicationAuthority",
+                "evidence": "Subsequent claims should be submitted once in six months i.e. the bills raised by TNEB from January to June should be preferred before August 31st of the year and from July to December before 28th of February of the succeeding year."
+            },
+            "reason": "Unsupported or empty evidence",
+            "candidate_evidence": "TNEB"
+        },
+        {
+            "scheme_id": "MTU2OQ==",
+            "scheme_name": "Pipes carrying water from source to field",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=MTU2OQ==",
+            "entity": {
+                "name": "20% flow to women farmers/ women groups",
+                "type": "PriorityGroup",
+                "evidence": "20% flow to women farmers/ women groups will be ensured"
+            },
+            "reason": "Unsupported or empty evidence",
+            "candidate_evidence": "20% flow to women farmers/ women groups"
+        },
+        {
+            "scheme_id": "OTAw",
+            "scheme_name": "Production of Certified Seeds of Maize",
+            "source": "https://www.tn.gov.in/scheme_details.php?id=OTAw",
+            "entity": {
+                "name": "women farmers/ women groups",
+                "type": "PriorityGroup",
+                "evidence": "20% flow to women farmers/ women groups will be ensured"
+            },
+            "reason": "Unsupported or empty evidence",
+            "candidate_evidence": "women farmers/ women groups"
+        }
+    ]
+}
